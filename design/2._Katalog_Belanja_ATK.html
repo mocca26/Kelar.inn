@@ -1,0 +1,416 @@
+<!DOCTYPE html><html class="light" lang="id"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Kelar.in - Belanja Perlengkapan ATK &amp; Bahan Maket</title>
+<!-- Material Symbols Outlined Font -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Google Fonts: Plus Jakarta Sans -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary": "#a04100",
+            "on-secondary-container": "#fefcff",
+            "tertiary-fixed-dim": "#6bd8cb",
+            "primary-fixed-dim": "#ffb693",
+            "background": "#faf8ff",
+            "inverse-on-surface": "#eef0ff",
+            "surface": "#faf8ff",
+            "on-primary-fixed-variant": "#7a3000",
+            "inverse-surface": "#283044",
+            "on-primary-fixed": "#351000",
+            "secondary": "#0051d5",
+            "error": "#ba1a1a",
+            "primary-container": "#ff6b00",
+            "surface-container-lowest": "#ffffff",
+            "secondary-fixed": "#dbe1ff",
+            "tertiary": "#006a61",
+            "tertiary-fixed": "#89f5e7",
+            "surface-container": "#eaedff",
+            "on-tertiary-container": "#003833",
+            "on-tertiary": "#ffffff",
+            "surface-bright": "#faf8ff",
+            "outline": "#8e7164",
+            "surface-dim": "#d2d9f4",
+            "on-secondary": "#ffffff",
+            "outline-variant": "#e2bfb0",
+            "on-surface-variant": "#5a4136",
+            "surface-tint": "#a04100",
+            "on-primary": "#ffffff",
+            "primary-fixed": "#ffdbcc",
+            "inverse-primary": "#ffb693",
+            "error-container": "#ffdad6",
+            "secondary-fixed-dim": "#b4c5ff",
+            "surface-container-highest": "#dae2fd",
+            "secondary-container": "#316bf3",
+            "on-error-container": "#93000a",
+            "on-background": "#131b2e",
+            "surface-container-high": "#e2e7ff",
+            "on-primary-container": "#572000",
+            "on-secondary-fixed": "#00174b",
+            "on-secondary-fixed-variant": "#003ea8",
+            "on-error": "#ffffff",
+            "on-tertiary-fixed-variant": "#005049",
+            "on-tertiary-fixed": "#00201d",
+            "surface-container-low": "#f2f3ff",
+            "surface-variant": "#dae2fd",
+            "on-surface": "#131b2e",
+            "tertiary-container": "#36aa9d"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xl": "1.5rem",
+            "space-md": "0.75rem",
+            "margin": "1rem",
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem",
+            "space-lg": "1rem",
+            "gutter": "1rem"
+          },
+          "fontFamily": {
+            "headline-xl": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "headline-xl": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.03em", "fontWeight": "800"}],
+            "body-lg": ["16px", {"lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "400"}],
+            "label-lg": ["14px", {"lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+            "headline-md": ["20px", {"lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+            "label-sm": ["10px", {"lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700"}],
+            "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+            "body-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "400"}],
+            "headline-lg": ["26px", {"lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+            "body-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400"}],
+            "headline-sm": ["17px", {"lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "600"}]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .filled-symbol {
+      font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex justify-center selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Mobile Viewport Container (390px baseline, max 640px) -->
+<div class="w-full max-w-lg min-h-screen bg-surface flex flex-col relative pb-20">
+<!-- 1. Top App Bar (Sesuai JSON Shared Component & Penyesuaian Halaman Belanja) -->
+<header class="sticky top-0 z-40 flex justify-between items-center w-full max-w-lg mx-auto px-4 py-3 bg-surface-container-lowest shadow-sm">
+<div class="flex items-center gap-2"><button aria-label="Kembali ke Beranda" class="w-9 h-9 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container active:scale-95 transition-transform"><span class="material-symbols-outlined text-on-surface" data-icon="arrow_back">arrow_back</span></button>
+<button aria-label="Menu Kampus" class="w-9 h-9 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-primary-container" data-icon="storefront">storefront</span>
+</button>
+<div><h1 class="text-headline-sm font-headline-sm tracking-tight text-on-surface leading-tight font-bold">Belanja ATK</h1></div>
+</div>
+<!-- Cart Icon with Badge -->
+<button aria-label="Keranjang Belanja" class="relative w-10 h-10 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-primary-container" data-icon="shopping_cart">shopping_cart</span>
+<span class="absolute 1 top-1.5 right-1.5 min-w-[18px] h-[18px] px-1 flex items-center justify-center text-[10px] font-bold text-on-primary bg-primary-container rounded-full ring-2 ring-surface-container-lowest animate-pulse">
+          3
+        </span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 px-4 pt-3 flex flex-col gap-3.5">
+<!-- 2. Search Bar -->
+<div class="relative w-full">
+<div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-outline">
+<span class="material-symbols-outlined text-[20px]" data-icon="search">search</span>
+</div>
+<input class="w-full h-12 pl-10 pr-10 text-body-md font-body-md bg-surface-container-lowest rounded-xl border border-surface-container-highest placeholder:text-outline focus:outline-none focus:border-secondary focus:ring-2 focus:ring-secondary-fixed text-on-surface transition-all shadow-sm" placeholder="Cari foam board, cutter, balsa, kertas..." type="text">
+<button aria-label="Filter Spesifik" class="absolute inset-y-0 right-0 pr-3.5 flex items-center text-outline hover:text-on-surface">
+<span class="material-symbols-outlined text-[20px]" data-icon="tune">tune</span>
+</button>
+</div>
+<!-- Category Filter Chips (Horizontal Scrollable) -->
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar -mx-4 px-4 py-1">
+<!-- Chip 1: Semua (Active) -->
+<button class="whitespace-nowrap px-4 py-1.5 rounded-full text-label-md font-label-md bg-on-surface text-surface-container-lowest shadow-sm flex items-center gap-1 active:scale-95 transition-transform">
+          Semua
+        </button>
+<!-- Chip 2: ATK Harian -->
+<button class="whitespace-nowrap px-3.5 py-1.5 rounded-full text-label-md font-label-md bg-surface-container-lowest text-on-surface-variant border border-surface-container-highest hover:bg-surface-container active:scale-95 transition-transform flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary" data-icon="edit">edit</span>
+          ATK Harian
+        </button>
+<!-- Chip 3: Bahan Maket & Seni -->
+<button class="whitespace-nowrap px-3.5 py-1.5 rounded-full text-label-md font-label-md bg-surface-container-lowest text-on-surface-variant border border-surface-container-highest hover:bg-surface-container active:scale-95 transition-transform flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary" data-icon="architecture">architecture</span>
+          Bahan Maket &amp; Seni
+        </button>
+<!-- Chip 4: Kertas & Buku -->
+<button class="whitespace-nowrap px-3.5 py-1.5 rounded-full text-label-md font-label-md bg-surface-container-lowest text-on-surface-variant border border-surface-container-highest hover:bg-surface-container active:scale-95 transition-transform flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-tertiary" data-icon="menu_book">menu_book</span>
+          Kertas &amp; Buku
+        </button>
+<!-- Chip 5: Peralatan Gambar -->
+<button class="whitespace-nowrap px-3.5 py-1.5 rounded-full text-label-md font-label-md bg-surface-container-lowest text-on-surface-variant border border-surface-container-highest hover:bg-surface-container active:scale-95 transition-transform flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary-container" data-icon="draw">draw</span>
+          Peralatan Gambar
+        </button>
+</div>
+<!-- 3. Mini Delivery Promo Banner -->
+
+<!-- 4. Filter & Sort Bar -->
+<div class="flex items-center justify-between gap-2 pt-1 pb-1">
+<div class="relative">
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest border border-surface-container-highest text-label-md font-label-md text-on-surface shadow-xs active:scale-95 transition-transform">
+<span>Urutkan: <strong>Terlaris</strong></span>
+<span class="material-symbols-outlined text-[16px]" data-icon="arrow_drop_down">arrow_drop_down</span>
+</button>
+</div>
+
+</div>
+<!-- 5. Grid 2 Kolom Produk Mahasiswa -->
+<div class="grid grid-cols-2 gap-3 pb-24">
+<!-- Produk 1: Foam Board Polyfoam 5mm -->
+<article class="bg-surface-container-lowest rounded-xl border border-surface-container-highest p-2.5 flex flex-col justify-between shadow-sm relative group">
+<div class="relative w-full aspect-square bg-surface-container-low rounded-lg overflow-hidden mb-2.5 flex items-center justify-center">
+<img class="w-full h-full object-cover transition-transform group-hover:scale-105 duration-300" data-alt="Close up studio display of high density white polyfoam board 5mm thick for architectural scale models with sharp clean bevel cuts, photographed in soft balanced studio daylight against neutral slate backdrop with crisp collegiate stationery vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfJqu9zmjguQIiyvW8ID7Da03DarupM-cQ9eBE7ms1Fz4GbiTzqL-___LIiPMDp5_ivA2MetDKReO5SpMZH2INTWEvReqrw3FIZsLzzQ0GffvqpKGflihRMTHaAuwnEtCFbp5te4PEAObIovfhuEq0mukvMyVz3sIQKjZlXzqh2wY5vox75kddQLlalv2ZGnfs9kaE8njlDit7_2jOjZ_ima6QsnN2xuIFhs1ZxxaZ">
+<!-- Badge Kategori & Badge Terlaris -->
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded text-[10px] font-bold bg-primary-container text-on-primary uppercase tracking-wider shadow-xs">
+              Terlaris
+            </span>
+
+</div>
+<div class="flex flex-col flex-1">
+<div class="flex items-center gap-1 mb-1">
+<span class="material-symbols-outlined text-[14px] text-primary filled-symbol" data-icon="star">star</span>
+<span class="text-label-sm font-label-sm text-on-surface font-bold">4.9</span>
+<span class="text-body-sm font-body-sm text-outline text-[10px]">(128)</span>
+</div>
+<h3 class="text-label-md font-label-md text-on-surface line-clamp-2 leading-snug">
+              Foam Board Polyfoam 5mm Putih
+            </h3>
+<p class="text-body-sm font-body-sm text-outline text-[11px] mt-0.5">Ukuran 40 x 60 cm</p>
+<div class="mt-auto pt-2 flex items-center justify-between gap-1">
+<div>
+<span class="text-label-sm font-label-sm text-outline block text-[9px] -mb-0.5">Harga</span>
+<span class="text-headline-sm font-headline-sm text-primary font-bold">Rp22.000</span>
+</div>
+<button aria-label="Tambah Foam Board ke Keranjang" class="w-8 h-8 rounded-lg bg-primary-container text-on-primary flex items-center justify-center shadow-sm hover:bg-primary active:scale-90 transition-transform" onclick="incrementCart('Foam Board', 22000)" title="Tambah ke Keranjang">
+<span class="material-symbols-outlined text-[18px]" data-icon="add">add</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Produk 2: Kertas Karton Manila Warna -->
+<article class="bg-surface-container-lowest rounded-xl border border-surface-container-highest p-2.5 flex flex-col justify-between shadow-sm relative group">
+<div class="relative w-full aspect-square bg-surface-container-low rounded-lg overflow-hidden mb-2.5 flex items-center justify-center">
+<img class="w-full h-full object-cover transition-transform group-hover:scale-105 duration-300" data-alt="Organized flatlay assortment of colorful Manila craft cardstock paper sheets arranged neatly in smooth gradient steps, shot in bright minimal design studio light with sharp paper texture details and crisp edges." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSczrF1RckRLs6rsjDqf1MdyWHQr9QiL5udOpLmpUk0hxIT51v_UKKtiDuXHqtCrNYQNw8jd6i0UNK6BVjmGje_c47SgRD9ukiJuJOXKL8tbksSRHIcNHpOye6AUUoCr8q6s1-y79Mx1D0kZWDclBLW9jyyn8y-h6xc83XYLRp08JRBkHXFt66AGTkCGeDYMwVDfLpahRNAoPViorllAKeXZfGcqLIzhFGdcUbvhyx">
+
+</div>
+<div class="flex flex-col flex-1">
+<div class="flex items-center gap-1 mb-1">
+<span class="material-symbols-outlined text-[14px] text-primary filled-symbol" data-icon="star">star</span>
+<span class="text-label-sm font-label-sm text-on-surface font-bold">4.8</span>
+<span class="text-body-sm font-body-sm text-outline text-[10px]">(84)</span>
+</div>
+<h3 class="text-label-md font-label-md text-on-surface line-clamp-2 leading-snug">
+              Kertas Karton Manila Warna
+            </h3>
+<p class="text-body-sm font-body-sm text-outline text-[11px] mt-0.5">Plano 61 x 86 cm</p>
+<div class="mt-auto pt-2 flex items-center justify-between gap-1">
+<div>
+<span class="text-label-sm font-label-sm text-outline block text-[9px] -mb-0.5">Harga / lbr</span>
+<span class="text-headline-sm font-headline-sm text-primary font-bold">Rp3.500</span>
+</div>
+<button aria-label="Tambah Karton Manila ke Keranjang" class="w-8 h-8 rounded-lg bg-primary-container text-on-primary flex items-center justify-center shadow-sm hover:bg-primary active:scale-90 transition-transform" onclick="incrementCart('Karton Manila', 3500)" title="Tambah ke Keranjang">
+<span class="material-symbols-outlined text-[18px]" data-icon="add">add</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Produk 3: Cutter Joyko Besi L-500 -->
+<article class="bg-surface-container-lowest rounded-xl border border-surface-container-highest p-2.5 flex flex-col justify-between shadow-sm relative group">
+<div class="relative w-full aspect-square bg-surface-container-low rounded-lg overflow-hidden mb-2.5 flex items-center justify-center">
+<img class="w-full h-full object-cover transition-transform group-hover:scale-105 duration-300" data-alt="Heavy duty steel precision utility cutter knife Joyko model placed diagonally on an architect green self healing cutting mat with clean studio lighting, realistic metal reflections and professional design workstation background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuABIa8PThWefZegnjOM1gVxWY-0DqN63lGNzt90b9yqltUln1ifJ5nYi1V-G2BVyd8NlyHiALaufv13gN1CEtC5TLTXLjyIe3gtK_Q0CwOOs0Erao6qfUWzv5awe4Iy53ae0gTPW3ACG9Nq4mCXih-KPjk9IsyxIJx0NzPBbT9rixzFsMqx6WkzNnXyYxzsndIa3SnHuqgCjbtG7PLhjE8X05IlALhpu6cxgjC8d2XD">
+
+</div>
+<div class="flex flex-col flex-1">
+<div class="flex items-center gap-1 mb-1">
+<span class="material-symbols-outlined text-[14px] text-primary filled-symbol" data-icon="star">star</span>
+<span class="text-label-sm font-label-sm text-on-surface font-bold">4.9</span>
+<span class="text-body-sm font-body-sm text-outline text-[10px]">(240)</span>
+</div>
+<h3 class="text-label-md font-label-md text-on-surface line-clamp-2 leading-snug">
+              Cutter Joyko Besi L-500 Auto-Lock
+            </h3>
+<p class="text-body-sm font-body-sm text-outline text-[11px] mt-0.5">Bodi Metal Kokoh</p>
+<div class="mt-auto pt-2 flex items-center justify-between gap-1">
+<div>
+<span class="text-label-sm font-label-sm text-outline block text-[9px] -mb-0.5">Harga</span>
+<span class="text-headline-sm font-headline-sm text-primary font-bold">Rp14.000</span>
+</div>
+<button aria-label="Tambah Cutter Joyko ke Keranjang" class="w-8 h-8 rounded-lg bg-primary-container text-on-primary flex items-center justify-center shadow-sm hover:bg-primary active:scale-90 transition-transform" onclick="incrementCart('Cutter Joyko', 14000)" title="Tambah ke Keranjang">
+<span class="material-symbols-outlined text-[18px]" data-icon="add">add</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Produk 4: Penggaris Besi 30cm -->
+<article class="bg-surface-container-lowest rounded-xl border border-surface-container-highest p-2.5 flex flex-col justify-between shadow-sm relative group">
+<div class="relative w-full aspect-square bg-surface-container-low rounded-lg overflow-hidden mb-2.5 flex items-center justify-center">
+<img class="w-full h-full object-cover transition-transform group-hover:scale-105 duration-300" data-alt="Stainless steel 30 centimeter technical drafting ruler with etched metric centimeter measurements lying on an engineering blueprint paper with crisp contrast, high detail surface finish, modern student desk scene." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmhQh570C27p4VFGyC1xc0k94hcWdvOzKbhiivmnTG2K8L-LimWnpNq5NbS3Sql-MX1pPSH5B3qaCiGu-h-VLjetzPV63fyn_osnGDiZbRhGuSpPhZ7T8Zun3rAjTM3gMubEsKIvShjWapZDVjYMQDB8hD2nKjRdRumUH6lyru1ViHt9mJkh082uAnMI6za_aHZFnYbhm2JfX8o1yUm1N_l342eSqR9ekX3oDv4mKt">
+
+</div>
+<div class="flex flex-col flex-1">
+<div class="flex items-center gap-1 mb-1">
+<span class="material-symbols-outlined text-[14px] text-primary filled-symbol" data-icon="star">star</span>
+<span class="text-label-sm font-label-sm text-on-surface font-bold">4.7</span>
+<span class="text-body-sm font-body-sm text-outline text-[10px]">(95)</span>
+</div>
+<h3 class="text-label-md font-label-md text-on-surface line-clamp-2 leading-snug">
+              Penggaris Besi Stainless 30cm
+            </h3>
+<p class="text-body-sm font-body-sm text-outline text-[11px] mt-0.5">Tahan Potongan Cutter</p>
+<div class="mt-auto pt-2 flex items-center justify-between gap-1">
+<div>
+<span class="text-label-sm font-label-sm text-outline block text-[9px] -mb-0.5">Harga</span>
+<span class="text-headline-sm font-headline-sm text-primary font-bold">Rp9.500</span>
+</div>
+<button aria-label="Tambah Penggaris Besi ke Keranjang" class="w-8 h-8 rounded-lg bg-primary-container text-on-primary flex items-center justify-center shadow-sm hover:bg-primary active:scale-90 transition-transform" onclick="incrementCart('Penggaris Besi', 9500)" title="Tambah ke Keranjang">
+<span class="material-symbols-outlined text-[18px]" data-icon="add">add</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Produk 5: Double Tape Foam 3M -->
+<article class="bg-surface-container-lowest rounded-xl border border-surface-container-highest p-2.5 flex flex-col justify-between shadow-sm relative group">
+<div class="relative w-full aspect-square bg-surface-container-low rounded-lg overflow-hidden mb-2.5 flex items-center justify-center">
+<img class="w-full h-full object-cover transition-transform group-hover:scale-105 duration-300" data-alt="Roll of industrial double-sided foam mounting tape with green liner brandished cleanly on a bright studio surface alongside crafting tools, sharp macro product photography with neutral lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSDjoHHPG520xIW7V6Nb8ehSyuJN4ASmdNce4jqUsdvLwt9nvbt9JR4Aqk8SD9IKXKV0RHopytvM2I_RBtDHNXOcPb5SIP-JmJC1BkJhVOojg6yoUTqUsVYpxcqRgyQqAijgrI4PXWJplaQCTaGQV8WgGzjzmDexc6RL0mOGzu_38505edYYV6II63Y1qxgwA3CgW7hY6VnVmJAhqvccMWW2QLTnapTkJxL6pI2OcW">
+
+</div>
+<div class="flex flex-col flex-1">
+<div class="flex items-center gap-1 mb-1">
+<span class="material-symbols-outlined text-[14px] text-primary filled-symbol" data-icon="star">star</span>
+<span class="text-label-sm font-label-sm text-on-surface font-bold">5.0</span>
+<span class="text-body-sm font-body-sm text-outline text-[10px]">(312)</span>
+</div>
+<h3 class="text-label-md font-label-md text-on-surface line-clamp-2 leading-snug">
+              Double Tape Foam 3M Kuat 24mm
+            </h3>
+<p class="text-body-sm font-body-sm text-outline text-[11px] mt-0.5">Daya Rekat Tinggi</p>
+<div class="mt-auto pt-2 flex items-center justify-between gap-1">
+<div>
+<span class="text-label-sm font-label-sm text-outline block text-[9px] -mb-0.5">Harga</span>
+<span class="text-headline-sm font-headline-sm text-primary font-bold">Rp12.000</span>
+</div>
+<button aria-label="Tambah Double Tape Foam ke Keranjang" class="w-8 h-8 rounded-lg bg-primary-container text-on-primary flex items-center justify-center shadow-sm hover:bg-primary active:scale-90 transition-transform" onclick="incrementCart('Tape Foam 3M', 12000)" title="Tambah ke Keranjang">
+<span class="material-symbols-outlined text-[18px]" data-icon="add">add</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Produk 6: Spidol Snowman Boardmarker Hitam -->
+<article class="bg-surface-container-lowest rounded-xl border border-surface-container-highest p-2.5 flex flex-col justify-between shadow-sm relative group">
+<div class="relative w-full aspect-square bg-surface-container-low rounded-lg overflow-hidden mb-2.5 flex items-center justify-center">
+<img class="w-full h-full object-cover transition-transform group-hover:scale-105 duration-300" data-alt="Classic Snowman black boardmarker pen positioned on a clean white drafting table with a crisp handwritten formula in deep black ink, studio lighting emphasizing clean stationery finish." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_dgN_BGNqlLVYimeb-B5IEhP6V8GuTd4fiYUdVR9KUkxP66KfU6r-cT0DKwfA6OXLfLU0SuHyGVd5sZe7cvOxkYBhWzkRD7B5FN9HQUBBpZ0BBwdyL4M1cSMkUjWyIrxbVoKzYd-5NdzJCQMC1rQJxV9dzeKxMXJVn5-cM1MgelSHPKZ-LdLKb9mCHK2I98YlAm0Dqum0JPZ-q3Pely3ITgJv4Tu102NHQHsaJDT3">
+
+</div>
+<div class="flex flex-col flex-1">
+<div class="flex items-center gap-1 mb-1">
+<span class="material-symbols-outlined text-[14px] text-primary filled-symbol" data-icon="star">star</span>
+<span class="text-label-sm font-label-sm text-on-surface font-bold">4.8</span>
+<span class="text-body-sm font-body-sm text-outline text-[10px]">(176)</span>
+</div>
+<h3 class="text-label-md font-label-md text-on-surface line-clamp-2 leading-snug">
+              Spidol Snowman Boardmarker Hitam
+            </h3>
+<p class="text-body-sm font-body-sm text-outline text-[11px] mt-0.5">Tinta Tebal &amp; Cepat Kering</p>
+<div class="mt-auto pt-2 flex items-center justify-between gap-1">
+<div>
+<span class="text-label-sm font-label-sm text-outline block text-[9px] -mb-0.5">Harga</span>
+<span class="text-headline-sm font-headline-sm text-primary font-bold">Rp8.500</span>
+</div>
+<button aria-label="Tambah Spidol Snowman ke Keranjang" class="w-8 h-8 rounded-lg bg-primary-container text-on-primary flex items-center justify-center shadow-sm hover:bg-primary active:scale-90 transition-transform" onclick="incrementCart('Spidol Snowman', 8500)" title="Tambah ke Keranjang">
+<span class="material-symbols-outlined text-[18px]" data-icon="add">add</span>
+</button>
+</div>
+</div>
+</article>
+</div>
+</main>
+<!-- 6. Floating Cart Summary Bar Mini (Docked tepat di atas Bottom Nav Bar) -->
+<div class="sticky bottom-4 mx-4 mt-auto mb-4 z-50 bg-[#131b2e] text-white p-3.5 px-4 rounded-2xl shadow-2xl flex items-center justify-between border border-surface-container-highest/20 transition-all duration-200"><div class="flex items-center gap-3"><div class="w-10 h-10 rounded-xl bg-primary-container text-on-primary flex items-center justify-center shadow-xs shrink-0"><span class="material-symbols-outlined text-[20px] text-white" data-icon="shopping_cart">shopping_cart</span></div><div class="flex flex-col justify-center"><span class="text-[11px] font-medium text-slate-300 tracking-tight" id="cart-item-count">3 Barang di Keranjang</span><div class="text-[18px] font-bold text-white leading-tight tracking-tight mt-0.5" id="cart-total-price">Rp41.500</div></div></div><button class="px-5 py-2.5 rounded-xl bg-primary-container hover:bg-primary active:scale-95 text-white text-label-md font-bold shadow-md flex items-center gap-1.5 transition-all"><span>Lihat Keranjang</span><span class="material-symbols-outlined text-[16px] text-white" data-icon="arrow_forward">arrow_forward</span></button></div>
+<!-- 7. Bottom Navigation Bar (Sesuai Shared Component JSON: 'Belanja' Aktif) -->
+<!--
+      Shared Component Spec:
+      - destination_count: 5
+      - label_texts: ["Beranda", "Belanja", "Cetak", "Riwayat", "Profil"]
+      - icons: ["home", "storefront", "print", "receipt_long", "person"]
+      - style_active_navigation: "flex flex-col items-center justify-center text-primary-container dark:text-inverse-primary font-bold py-1 px-3 rounded-full bg-primary-fixed dark:bg-primary-container"
+      - style_inactive_navigation: "flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-dim font-medium py-1 px-3"
+      - style_shell_layout: "fixed bottom-0 left-0 right-0 z-50 flex justify-around items-center w-full max-w-lg mx-auto px-2 py-2 pb-safe bg-surface-container-lowest dark:bg-inverse-surface"
+    -->
+
+</div>
+<!-- Micro-interaction Vanilla JS -->
+<script>
+    let cartCount = 3;
+    let cartTotal = 41500;
+
+    function incrementCart(productName, price) {
+      cartCount += 1;
+      cartTotal += price;
+
+      // Update badge
+      const countLabel = document.getElementById('cart-item-count');
+      const priceLabel = document.getElementById('cart-total-price');
+      
+      if (countLabel && priceLabel) {
+        countLabel.textContent = `${cartCount} Barang di Keranjang`;
+        priceLabel.textContent = `Rp${cartTotal.toLocaleString('id-ID')}`;
+      }
+
+      // Quick visual feedback toast-like vibration effect on floating bar
+      const floatingBar = document.querySelector('.fixed.bottom-\\[68px\\] > div');
+      if (floatingBar) {
+        floatingBar.classList.add('scale-105');
+        setTimeout(() => floatingBar.classList.remove('scale-105'), 180);
+      }
+    }
+  </script>
+
+
+
+
+</body></html>

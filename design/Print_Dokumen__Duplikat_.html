@@ -1,0 +1,227 @@
+<!DOCTYPE html><html lang="id"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Print Dokumen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            primary: {
+              DEFAULT: '#ff6b00',
+              container: '#ff6b00',
+              hover: '#e55f00',
+              light: '#fff4eb',
+            },
+            surface: {
+              DEFAULT: '#faf8ff',
+              container: '#f2f3ff',
+              dim: '#d2d9f4',
+            }
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    .material-symbols-outlined.fill {
+      font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="bg-slate-100 font-sans text-slate-800 antialiased min-h-screen flex justify-center items-start">
+<!-- Mobile App Frame Container (max-w-[420px] mobile viewport portrait) -->
+<div class="w-full max-w-[420px] bg-slate-50 min-h-screen relative flex flex-col justify-between shadow-2xl border-x border-slate-200 pb-28">
+<!-- Header -->
+<header class="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-slate-100 px-4 py-3.5 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<button class="text-slate-700 hover:text-slate-900 transition-colors p-1 -ml-1 flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[24px]">content_copy</span>
+<h1 class="text-base font-bold text-slate-900 tracking-tight">Fotokopi Berkas</h1>
+</div>
+</div>
+<div class="relative">
+<button class="text-primary hover:text-primary-hover transition-colors p-1 flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">shopping_cart</span>
+</button>
+<span class="absolute -top-1 -right-1 bg-primary text-white text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center shadow-sm">3</span>
+</div>
+</header>
+<!-- Main Content Form -->
+<main class="p-4 space-y-4 w-full">
+<!-- Berkas Terunggah -->
+
+<!-- Ukuran Kertas -->
+<section class="bg-white rounded-2xl p-4 border border-slate-100 shadow-sm space-y-3">
+<div class="flex items-center gap-2 text-slate-800 font-semibold text-sm">
+<span class="material-symbols-outlined text-blue-500 text-[18px]">crop</span>
+<span>Ukuran Kertas</span>
+</div>
+<div class="grid grid-cols-4 gap-2">
+<button class="flex flex-col items-center justify-center py-2.5 px-1 bg-blue-600 text-white rounded-xl font-bold shadow-xs">
+<span class="text-xs">A4</span>
+<span class="text-[9px] font-normal opacity-85">21 x 29.7 cm</span>
+</button>
+<button class="flex flex-col items-center justify-center py-2.5 px-1 bg-slate-50 border border-slate-200 text-slate-700 rounded-xl hover:bg-slate-100 transition-colors">
+<span class="text-xs font-bold">F4/Folio</span>
+<span class="text-[9px] text-slate-500">21.5 x 33 cm</span>
+</button>
+<button class="flex flex-col items-center justify-center py-2.5 px-1 bg-slate-50 border border-slate-200 text-slate-700 rounded-xl hover:bg-slate-100 transition-colors">
+<span class="text-xs font-bold">A3</span>
+<span class="text-[9px] text-slate-500">29.7 x 42 cm</span>
+</button>
+<button class="flex flex-col items-center justify-center py-2.5 px-1 bg-slate-50 border border-slate-200 text-slate-700 rounded-xl hover:bg-slate-100 transition-colors">
+<span class="text-xs font-bold">Custom</span>
+<span class="text-[9px] text-slate-500">Atur</span>
+</button>
+</div>
+</section>
+<!-- Pilihan Warna Tinta -->
+<section class="bg-white rounded-2xl p-4 border border-slate-100 shadow-sm space-y-3">
+<div class="flex items-center gap-2 text-slate-800 font-semibold text-sm">
+<span class="material-symbols-outlined text-blue-500 text-[18px]">palette</span>
+<span>Pilihan Warna Tinta</span>
+</div>
+<div class="space-y-2">
+<!-- Hitam Putih -->
+<label class="flex items-center justify-between p-3 rounded-xl border border-slate-200 hover:border-blue-400 bg-slate-50/50 cursor-pointer transition-colors">
+<div class="flex items-center gap-2.5">
+<input class="accent-blue-600 w-4 h-4" name="color_option" type="radio">
+<div>
+<p class="text-xs font-bold text-slate-800">Hitam Putih</p>
+<p class="text-[11px] text-slate-500">Teks &amp; dokumen standar</p>
+</div>
+</div>
+<span class="text-xs font-bold text-slate-800">Rp500/lbr</span>
+</label>
+<!-- Warna Sebagian -->
+
+<!-- Full Color (Selected) -->
+<label class="flex items-center justify-between p-3 rounded-xl border-2 border-blue-600 bg-blue-50/30 cursor-pointer">
+<div class="flex items-center gap-2.5">
+<input checked="" class="accent-blue-600 w-4 h-4" name="color_option" type="radio">
+<div>
+<div class="flex items-center gap-1.5">
+<p class="text-xs font-bold text-slate-900">Full Color</p>
+<span class="bg-blue-600 text-white text-[9px] font-semibold px-1.5 py-0.5 rounded-full">Populer</span>
+</div>
+<p class="text-[11px] text-slate-500">Resolusi tajam vivid graphics</p>
+</div>
+</div>
+<span class="text-xs font-bold text-blue-600">Rp2.000/lbr</span>
+</label>
+</div>
+</section>
+<!-- Pengaturan Sisi & Halaman -->
+<section class="bg-white rounded-2xl p-4 border border-slate-100 shadow-sm space-y-3">
+<div class="flex items-center gap-2 text-slate-800 font-semibold text-sm">
+<span class="material-symbols-outlined text-blue-500 text-[18px]">auto_stories</span>
+<span>Pengaturan Sisi</span>
+</div>
+<div class="space-y-3">
+<div>
+<label class="text-xs font-medium text-slate-600 mb-1.5 block">Sisi Cetak</label>
+<div class="grid grid-cols-2 gap-2">
+<button class="py-2 px-3 rounded-xl border border-slate-200 text-xs font-semibold text-slate-600 hover:bg-slate-50">1 Sisi</button>
+<button class="py-2 px-3 rounded-xl border-2 border-blue-600 text-xs font-bold text-blue-600 bg-blue-50/20">Bolak-Balik</button>
+</div>
+</div>
+
+</div>
+</section>
+<!-- Pilihan Finishing / Jilid -->
+<section class="bg-white rounded-2xl p-4 border border-slate-100 shadow-sm space-y-3">
+<div class="flex items-center gap-2 text-slate-800 font-semibold text-sm">
+<span class="material-symbols-outlined text-blue-500 text-[18px]">book</span>
+<span>Pilihan Finishing / Jilid</span>
+</div>
+<div class="space-y-2">
+<label class="flex items-center justify-between p-3 rounded-xl border border-slate-200 bg-slate-50/40 cursor-pointer">
+<div class="flex items-center gap-2">
+<input class="accent-blue-600 w-4 h-4" name="finishing" type="radio">
+<span class="text-xs font-semibold text-slate-700">Tanpa Jilid</span>
+</div>
+<span class="text-xs font-medium text-slate-500">Gratis</span>
+</label>
+<label class="flex items-center justify-between p-3 rounded-xl border border-slate-200 bg-slate-50/40 cursor-pointer">
+<div class="flex items-center gap-2">
+<input class="accent-blue-600 w-4 h-4" name="finishing" type="radio">
+<span class="text-xs font-semibold text-slate-700">Jilid Staples</span>
+</div>
+<span class="text-xs font-bold text-slate-700">+Rp1.500</span>
+</label>
+<label class="flex items-center justify-between p-3 rounded-xl border border-slate-200 bg-slate-50/40 cursor-pointer">
+<div class="flex items-center gap-2">
+<input class="accent-blue-600 w-4 h-4" name="finishing" type="radio">
+<span class="text-xs font-semibold text-slate-700">Jilid Spiral Kawat</span>
+</div>
+<span class="text-xs font-bold text-slate-700">+Rp8.000</span>
+</label>
+<label class="flex items-center justify-between p-3 rounded-xl border-2 border-blue-600 bg-blue-50/30 cursor-pointer">
+<div class="flex items-center gap-2">
+<input checked="" class="accent-blue-600 w-4 h-4" name="finishing" type="radio">
+<span class="text-xs font-bold text-slate-900">Jilid Soft Cover Mika</span>
+</div>
+<span class="text-xs font-bold text-blue-600">+Rp5.000</span>
+</label>
+<label class="flex items-center justify-between p-3 rounded-xl border border-slate-200 bg-slate-50/40 cursor-pointer">
+<div class="flex items-center gap-2">
+<input class="accent-blue-600 w-4 h-4" name="finishing" type="radio">
+<span class="text-xs font-semibold text-slate-700">Hard Cover Skripsi</span>
+</div>
+<span class="text-xs font-bold text-slate-700">+Rp25.000</span>
+</label>
+</div>
+</section>
+<!-- Jumlah Salinan -->
+<section class="bg-white rounded-2xl p-4 border border-slate-100 shadow-sm flex items-center justify-between">
+<div>
+<h4 class="text-xs font-bold text-slate-800">Jumlah Salinan</h4>
+<p class="text-[11px] text-slate-500">Kebutuhan rangkap berkas</p>
+</div>
+<div class="flex items-center gap-3 bg-slate-100/80 px-2 py-1 rounded-xl">
+<button class="w-7 h-7 rounded-lg bg-white shadow-2xs flex items-center justify-center text-slate-700 font-bold hover:bg-slate-50 transition-colors">-</button>
+<span class="text-sm font-bold text-slate-800 min-w-[16px] text-center">2</span>
+<button class="w-7 h-7 rounded-lg bg-white shadow-2xs flex items-center justify-center text-slate-700 font-bold hover:bg-slate-50 transition-colors">+</button>
+</div>
+</section>
+<!-- Catatan Tambahan -->
+<section class="bg-white rounded-2xl p-4 border border-slate-100 shadow-sm space-y-2">
+<h4 class="text-xs font-bold text-slate-800">Catatan Tambahan</h4>
+<div class="relative">
+<input class="w-full text-xs text-slate-700 bg-slate-50 border border-slate-200 rounded-xl px-3 py-2.5 pr-8 focus:outline-none focus:border-blue-500" type="text" value="Mohon print bolak-balik (duplex) rapi ya kak">
+<span class="material-symbols-outlined text-slate-400 text-[18px] absolute right-2.5 top-2.5">edit_note</span>
+</div>
+</section>
+</main>
+<!-- Sticky Bottom Checkout Bar -->
+<footer class="fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-slate-200 p-4 max-w-[420px] mx-auto shadow-lg">
+<div class="flex items-center justify-between mb-2">
+<span class="text-xs text-slate-500 font-medium">Total Biaya</span>
+<span class="text-lg font-black text-primary">Rp24.000</span>
+</div>
+<button class="w-full bg-primary hover:bg-primary-hover active:scale-[0.99] transition-all text-white font-bold py-3.5 px-4 rounded-xl flex items-center justify-center gap-2 shadow-md shadow-orange-500/20">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+<span>+ Tambahkan ke Keranjang</span>
+</button>
+</footer>
+</div>
+
+
+
+
+</body></html>

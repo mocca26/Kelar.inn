@@ -1,0 +1,332 @@
+<!DOCTYPE html><html class="light" lang="id"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Kelar.in - Profil Mahasiswa</title>
+<!-- Google Fonts: Plus Jakarta Sans -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&amp;display=swap" rel="stylesheet">
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-secondary-fixed": "#00174b",
+            "surface-container-highest": "#dae2fd",
+            "on-error": "#ffffff",
+            "background": "#faf8ff",
+            "inverse-surface": "#283044",
+            "primary-fixed": "#ffdbcc",
+            "on-secondary-container": "#fefcff",
+            "secondary-fixed-dim": "#b4c5ff",
+            "on-secondary-fixed-variant": "#003ea8",
+            "on-primary-fixed-variant": "#7a3000",
+            "surface-container-high": "#e2e7ff",
+            "secondary": "#0051d5",
+            "surface-tint": "#a04100",
+            "surface-container": "#eaedff",
+            "tertiary-fixed": "#89f5e7",
+            "on-primary-container": "#572000",
+            "tertiary-container": "#36aa9d",
+            "surface-dim": "#d2d9f4",
+            "on-tertiary-container": "#003833",
+            "on-primary": "#ffffff",
+            "on-tertiary-fixed": "#00201d",
+            "surface-container-lowest": "#ffffff",
+            "secondary-container": "#316bf3",
+            "outline-variant": "#e2bfb0",
+            "on-primary-fixed": "#351000",
+            "tertiary-fixed-dim": "#6bd8cb",
+            "surface-variant": "#dae2fd",
+            "error": "#ba1a1a",
+            "surface": "#faf8ff",
+            "secondary-fixed": "#dbe1ff",
+            "on-tertiary": "#ffffff",
+            "on-secondary": "#ffffff",
+            "error-container": "#ffdad6",
+            "on-error-container": "#93000a",
+            "outline": "#8e7164",
+            "primary": "#a04100",
+            "on-background": "#131b2e",
+            "on-tertiary-fixed-variant": "#005049",
+            "inverse-on-surface": "#eef0ff",
+            "surface-bright": "#faf8ff",
+            "primary-container": "#ff6b00",
+            "primary-fixed-dim": "#ffb693",
+            "tertiary": "#006a61",
+            "surface-container-low": "#f2f3ff",
+            "on-surface-variant": "#5a4136",
+            "on-surface": "#131b2e",
+            "inverse-primary": "#ffb693"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin": "1rem",
+            "space-lg": "1rem",
+            "space-sm": "0.5rem",
+            "gutter": "1rem",
+            "space-md": "0.75rem",
+            "space-xs": "0.25rem",
+            "space-xl": "1.5rem"
+          },
+          "fontFamily": {
+            "headline-xl": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "headline-xl": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.03em", "fontWeight": "800" }],
+            "headline-sm": ["17px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "400" }],
+            "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }],
+            "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-lg": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    .material-symbols-fill {
+      font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+    }
+    body {
+      background-color: #F8FAFC;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .ambient-card {
+      box-shadow: 0px 2px 8px -2px rgba(15, 23, 42, 0.05), 0px 1px 3px rgba(15, 23, 42, 0.03);
+    }
+    .cta-glow {
+      box-shadow: 0px 6px 16px 0px rgba(255, 107, 0, 0.28);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen pb-28">
+<!-- TOP APP BAR CONTAINER (Docked Mobile Standard 390px - 640px Max Centered) -->
+<header class="sticky top-0 z-40 w-full max-w-lg mx-auto bg-surface-container-lowest/95 backdrop-blur-md px-4 py-3 shadow-sm flex items-center justify-between border-b border-surface-container-highest/60">
+<div class="flex items-center gap-2">
+<div class="w-9 h-9 rounded-xl bg-primary-fixed flex items-center justify-center text-primary-container font-extrabold text-label-lg">
+<span class="material-symbols-outlined text-primary-container" data-icon="school">school</span>
+</div>
+<div>
+<h1 class="text-headline-md font-headline-md font-extrabold text-on-surface tracking-tight">Kelar.in</h1>
+
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button aria-label="Notifikasi" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container transition-all active:scale-95">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button aria-label="Pengaturan" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container transition-all active:scale-95">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+</div>
+</header>
+<!-- MAIN SCROLLABLE CONTENT CANVAS -->
+<main class="w-full max-w-lg mx-auto px-4 pt-4 space-y-4"><!-- 1. IDENTITAS PENGGUNA & USER PROFILE CARD -->
+<section class="bg-surface-container-lowest rounded-2xl p-4 border border-surface-container-highest ambient-card relative overflow-hidden">
+  <div class="absolute -right-8 -top-8 w-36 h-36 bg-gradient-to-br from-primary-fixed/60 to-secondary-fixed/30 rounded-full blur-2xl pointer-events-none"></div>
+  <div class="flex items-start gap-3.5 relative z-10">
+    <div class="relative flex-shrink-0">
+      <img class="w-[72px] h-[72px] rounded-2xl object-cover ring-2 ring-primary-container shadow-md" data-alt="Foto profil Dimas Pratama" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAv7yUBVIIajQNOsaXtjSa7bwMLVjgz5Jr9-PTDjP8j-B3pfS8laLjr9ClrB-PXPCfwnYBjdiEVHR8Lq4vwRd8m8mac9R2ZXy7erSfqMM2apf7sro-gcZ0r5oiQAS5G6X-8yaFIVkHRBnY6_1WWnDduBxyRw6_6C9a57WY9sTjVUXP5GcUfWaXwhDdBazR1klIS_fP498_qbJBTr8vBF6t6kMmE0rTNWnhnng9I_i9lIy7t6tTFYD21OA">
+      <div class="absolute -bottom-1 -right-1 bg-primary-container text-white p-1 rounded-full border-2 border-white flex items-center justify-center shadow-sm" title="Terverifikasi">
+        <span class="material-symbols-outlined text-[13px] material-symbols-fill" data-icon="verified">verified</span>
+      </div>
+    </div>
+    <div class="flex-1 min-w-0">
+      <div class="flex items-center justify-between gap-1">
+        <h2 class="text-headline-sm font-headline-sm font-bold text-on-surface truncate">Dimas Pratama</h2>
+        <button class="px-2.5 py-1 rounded-lg bg-surface-container hover:bg-surface-container-high text-secondary hover:text-on-secondary-fixed text-label-sm font-label-sm font-bold flex items-center gap-1 transition-colors flex-shrink-0">
+          <span class="material-symbols-outlined text-[14px]" data-icon="edit">edit</span>
+          <span>Ubah Profil</span>
+        </button>
+      </div>
+      <p class="text-body-sm font-body-sm text-outline truncate mt-0.5">Arsitektur UI • Sem 7</p>
+      <!-- Kontak: Nomor Telepon & Email -->
+      <div class="mt-2 space-y-1 text-label-sm font-label-sm text-on-surface-variant">
+        <div class="flex items-center gap-1.5 truncate">
+          <span class="material-symbols-outlined text-[15px] text-secondary flex-shrink-0" data-icon="call">call</span>
+          <span class="truncate font-medium">+62 812-3456-7890</span>
+        </div>
+        <div class="flex items-center gap-1.5 truncate">
+          <span class="material-symbols-outlined text-[15px] text-primary-container flex-shrink-0" data-icon="mail">mail</span>
+          <span class="truncate font-medium">dimas.pratama@ui.ac.id</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Alamat Utama Langsung di Info Akun -->
+  <div class="mt-3.5 pt-3 border-t border-surface-container-highest relative z-10">
+    <div class="p-2.5 rounded-xl bg-surface-container-low border border-secondary-fixed flex items-start justify-between gap-2">
+      <div class="flex items-start gap-2 min-w-0">
+        <span class="material-symbols-outlined text-secondary text-[20px] mt-0.5 flex-shrink-0" data-icon="location_on">location_on</span>
+        <div class="min-w-0">
+          <div class="flex items-center gap-2 mb-0.5"><span class="text-label-sm font-label-sm font-bold text-on-surface">Alamat Utama</span></div>
+          <p class="text-body-sm font-body-sm text-outline leading-snug">Gedung GK Lt. 3, Studio &amp; Lab Arsitektur, FTUI Depok</p>
+        </div>
+      </div>
+      <button class="text-secondary hover:text-on-secondary-fixed text-label-sm font-label-sm font-semibold flex items-center gap-0.5 flex-shrink-0 mt-0.5">
+        <span>Kelola</span>
+        <span class="material-symbols-outlined text-[16px]" data-icon="chevron_right">chevron_right</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- 2. SALDO, KOIN KELAR & TRANSAKSI REWARD -->
+
+
+<!-- 3. KARTU RIWAYAT PESANAN AKTIF & RINGKASAN TERAKHIR -->
+
+
+<!-- 4. KELOMPOK MENU PENGATURAN & INFORMASI AKUN -->
+<section class="bg-surface-container-lowest rounded-2xl p-4 border border-surface-container-highest ambient-card space-y-1">
+  <h3 class="text-headline-sm font-headline-sm font-bold text-on-surface mb-2 px-1">Pengaturan &amp; Bantuan Akun</h3>
+
+  <!-- Menu Item 1: Riwayat Pesanan -->
+  
+
+  
+
+  <!-- Menu Item 2: Pengaturan Privasi -->
+  <a class="flex items-center justify-between py-2.5 px-2 rounded-xl text-on-surface hover:bg-surface-container group transition-colors" href="#">
+    <div class="flex items-center gap-3">
+      <div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-outline">
+        <span class="material-symbols-outlined text-[18px]" data-icon="lock">lock</span>
+      </div>
+      <div>
+        <span class="text-label-md font-label-md font-semibold block">Pengaturan Privasi</span>
+        <span class="text-body-sm font-body-sm text-outline">Keamanan akun, kerahasiaan berkas &amp; data cetak</span>
+      </div>
+    </div>
+    <span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+  </a>
+
+  <div class="h-[1px] bg-surface-container-highest w-full my-0.5"></div>
+
+  <!-- Menu Item 3: Pusat Bantuan -->
+  <a class="flex items-center justify-between py-2.5 px-2 rounded-xl text-on-surface hover:bg-surface-container group transition-colors" href="#">
+    <div class="flex items-center gap-3">
+      <div class="w-8 h-8 rounded-lg bg-tertiary-fixed/40 flex items-center justify-center text-tertiary">
+        <span class="material-symbols-outlined text-[18px]" data-icon="help">help</span>
+      </div>
+      <div>
+        <span class="text-label-md font-label-md font-semibold block">Pusat Bantuan</span>
+        <span class="text-body-sm font-body-sm text-outline">FAQ cetak kilat, batas ukuran file, &amp; panduan kurir</span>
+      </div>
+    </div>
+    <span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+  </a>
+
+  <div class="h-[1px] bg-surface-container-highest w-full my-0.5"></div>
+
+  <!-- Menu Item 4: Hubungi Kami -->
+  <a class="flex items-center justify-between py-2.5 px-2 rounded-xl text-on-surface hover:bg-surface-container group transition-colors" href="#">
+    <div class="flex items-center gap-3">
+      <div class="w-8 h-8 rounded-lg bg-primary-fixed/80 flex items-center justify-center text-primary-container">
+        <span class="material-symbols-outlined text-[18px]" data-icon="support_agent">support_agent</span>
+      </div>
+      <div>
+        <span class="text-label-md font-label-md font-semibold block">Hubungi Kami</span>
+        <span class="text-body-sm font-body-sm text-outline">WhatsApp &amp; CS Gerai Kampus siaga 24 jam</span>
+      </div>
+    </div>
+    <span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+  </a>
+
+  <div class="h-[1px] bg-surface-container-highest w-full my-0.5"></div>
+
+  <!-- Menu Item 5: Tentang Aplikasi -->
+  <a class="flex items-center justify-between py-2.5 px-2 rounded-xl text-on-surface hover:bg-surface-container group transition-colors" href="#">
+    <div class="flex items-center gap-3">
+      <div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary">
+        <span class="material-symbols-outlined text-[18px]" data-icon="info">info</span>
+      </div>
+      <div>
+        <span class="text-label-md font-label-md font-semibold block">Tentang Aplikasi</span>
+        <span class="text-body-sm font-body-sm text-outline">Kelar.in v2.4.0 • Solusi Lembur Cepat Mahasiswa</span>
+      </div>
+    </div>
+    <span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+  </a>
+</section>
+
+<!-- 5. KELUAR DARI AKUN & FOOTER -->
+<section class="pt-2 pb-6 space-y-3">
+  <button class="w-full py-3.5 px-4 rounded-xl border border-error-container bg-error-container/40 text-error font-label-lg font-bold flex items-center justify-center gap-2 hover:bg-error-container active:scale-[0.98] transition-all">
+    <span class="material-symbols-outlined text-[20px]" data-icon="logout">logout</span>
+    <span>Keluar dari Akun</span>
+  </button>
+  <div class="text-center space-y-0.5">
+    <p class="text-label-sm font-label-sm text-outline font-medium">Kelar.in App v2.4.0 (Campus Edition - UI Depok)</p>
+    <p class="text-[10px] text-outline/80">Solusi Lembur Cepat Mahasiswa © 2025</p>
+  </div>
+</section></main>
+<!-- SHARED COMPONENT BOTTOM NAVIGATION BAR (Mandatory Exact Blueprint) -->
+<!-- Target Tab: "Profil" is the Active Tab -->
+<nav class="fixed bottom-0 left-0 right-0 z-50 flex justify-around items-center w-full max-w-lg mx-auto px-2 py-2 pb-safe bg-surface-container-lowest dark:bg-inverse-surface shadow-lg dark:shadow-none border-t border-surface-container-highest dark:border-inverse-surface"><!-- 1. Beranda (Inactive) -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-dim font-medium py-1 px-3 hover:text-primary dark:hover:text-inverse-primary active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined text-[22px]" data-icon="home">home</span>
+<span class="text-label-sm font-label-sm mt-0.5">Beranda</span>
+</button>
+<!-- 2. Keranjang (Inactive) -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-dim font-medium py-1 px-3 hover:text-primary dark:hover:text-inverse-primary active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined text-[22px]" data-icon="shopping_cart">shopping_cart</span>
+<span class="text-label-sm font-label-sm mt-0.5">Keranjang</span>
+</button>
+<!-- 3. Riwayat (Inactive) -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-dim font-medium py-1 px-3 hover:text-primary dark:hover:text-inverse-primary active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined text-[22px]" data-icon="receipt_long">receipt_long</span>
+<span class="text-label-sm font-label-sm mt-0.5">Riwayat</span>
+</button>
+<!-- 4. Profil (ACTIVE TAB) -->
+<button class="flex flex-col items-center justify-center text-primary-container dark:text-inverse-primary font-bold py-1 px-3 rounded-full bg-primary-fixed dark:bg-primary-container active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined text-[22px] material-symbols-fill" data-icon="person">person</span>
+<span class="text-label-sm font-label-sm mt-0.5">Profil</span>
+</button></nav>
+<script>
+    // Lightweight tactile micro-interaction feedback
+    document.querySelectorAll('button, a').forEach(elem => {
+      elem.addEventListener('click', function(e) {
+        if(this.getAttribute('href') === '#') {
+          e.preventDefault();
+        }
+      });
+    });
+  </script>
+
+
+
+
+</body></html>

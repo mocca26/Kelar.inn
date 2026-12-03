@@ -1,0 +1,405 @@
+<!DOCTYPE html><html class="light" lang="id"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Layanan Laminating Dokumen - Kelar.in</title>
+<!-- Fonts & Icons -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-secondary-container": "#fefcff",
+            "on-primary-container": "#572000",
+            "surface-container-low": "#f2f3ff",
+            "on-secondary": "#ffffff",
+            "on-surface-variant": "#5a4136",
+            "surface-tint": "#a04100",
+            "outline": "#8e7164",
+            "on-surface": "#131b2e",
+            "outline-variant": "#e2bfb0",
+            "surface-container": "#eaedff",
+            "tertiary-container": "#36aa9d",
+            "on-error-container": "#93000a",
+            "error-container": "#ffdad6",
+            "on-secondary-fixed-variant": "#003ea8",
+            "surface-variant": "#dae2fd",
+            "surface-container-highest": "#dae2fd",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-high": "#e2e7ff",
+            "surface-bright": "#faf8ff",
+            "tertiary-fixed": "#89f5e7",
+            "secondary-container": "#316bf3",
+            "on-primary-fixed": "#351000",
+            "inverse-primary": "#ffb693",
+            "tertiary-fixed-dim": "#6bd8cb",
+            "on-tertiary-container": "#003833",
+            "on-background": "#131b2e",
+            "primary-fixed-dim": "#ffb693",
+            "secondary": "#0051d5",
+            "on-primary-fixed-variant": "#7a3000",
+            "secondary-fixed-dim": "#b4c5ff",
+            "background": "#faf8ff",
+            "primary-container": "#ff6b00",
+            "error": "#ba1a1a",
+            "inverse-on-surface": "#eef0ff",
+            "on-secondary-fixed": "#00174b",
+            "tertiary": "#006a61",
+            "on-error": "#ffffff",
+            "on-tertiary-fixed": "#00201d",
+            "primary": "#a04100",
+            "secondary-fixed": "#dbe1ff",
+            "surface-dim": "#d2d9f4",
+            "on-tertiary": "#ffffff",
+            "surface": "#faf8ff",
+            "inverse-surface": "#283044",
+            "primary-fixed": "#ffdbcc",
+            "on-primary": "#ffffff",
+            "on-tertiary-fixed-variant": "#005049"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "1rem",
+            "gutter": "1rem",
+            "space-xl": "1.5rem",
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem",
+            "space-md": "0.75rem",
+            "margin": "1rem"
+          },
+          "fontFamily": {
+            "headline-md": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "headline-xl": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "headline-sm": ["17px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+            "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }],
+            "headline-lg": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "400" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "headline-xl": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.03em", "fontWeight": "800" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .material-symbols-outlined.fill {
+      font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .custom-ring {
+      box-shadow: 0 0 0 2px #316bf3;
+    }
+    .glow-orange {
+      box-shadow: 0px 6px 16px 0px rgba(255, 107, 0, 0.28);
+    }
+    .subtle-card {
+      box-shadow: 0px 2px 8px -2px rgba(15, 23, 42, 0.05), 0px 1px 3px rgba(15, 23, 42, 0.03);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed min-h-screen pb-36">
+<!-- Mobile Wrapper Container (Max 640px) -->
+<div class="w-full max-w-lg mx-auto bg-surface min-h-screen relative flex flex-col">
+<!-- Top Navigation Header (Task-Focused with Back action: suppresses global navigation shells) -->
+<header class="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-surface-container-highest px-4 py-3.5 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<button aria-label="Kembali" class="text-on-surface hover:text-primary transition-colors p-1 -ml-1 flex items-center justify-center" type="button">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[24px]">layers</span>
+<h1 class="text-base font-bold text-on-surface tracking-tight font-headline-sm">Laminating</h1>
+</div>
+</div>
+<div class="relative">
+<button aria-label="Keranjang Belanja" class="text-primary-container hover:text-primary transition-colors p-1 flex items-center justify-center" type="button">
+<span class="material-symbols-outlined text-[24px]">shopping_cart</span>
+</button>
+<span class="absolute -top-1 -right-1 bg-primary-container text-white text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center shadow-sm">3</span>
+</div>
+</header>
+<!-- Main Order Form Content -->
+<main class="p-4 space-y-4 w-full">
+<!-- Metode Penyerahan Dokumen -->
+<section class="bg-surface-container-lowest rounded-2xl p-4 border border-surface-container-highest shadow-sm space-y-3">
+<div class="flex items-center gap-2 text-on-surface font-semibold text-sm">
+<span class="material-symbols-outlined text-secondary text-[18px]">input</span>
+<span>Metode Penyerahan Dokumen</span>
+</div>
+<div class="grid grid-cols-2 gap-2">
+<label class="delivery-option py-2 px-3 rounded-xl border-2 border-secondary-container bg-surface-container-low text-xs font-bold text-secondary text-center cursor-pointer transition-all flex items-center justify-center gap-1.5">
+<input checked="" class="hidden" name="submission_method" type="radio" value="integrated_print">
+<span>Unggah File</span>
+</label>
+<label class="delivery-option py-2 px-3 rounded-xl border border-surface-container-highest bg-surface-container-lowest text-xs font-semibold text-on-surface-variant hover:bg-surface-container text-center cursor-pointer transition-all flex items-center justify-center gap-1.5">
+<input class="hidden" name="submission_method" type="radio" value="physical_drop">
+<span>Berkas Fisik</span>
+</label>
+</div>
+<label class="flex flex-col items-center justify-center gap-1.5 p-4 rounded-xl border-2 border-dashed border-surface-container-highest bg-surface-container-low/50 hover:border-secondary-container hover:bg-surface-container-low cursor-pointer transition-all text-center"><input class="hidden" type="file" accept=".pdf,.jpg,.jpeg,.png"><span class="material-symbols-outlined text-secondary text-[24px]">cloud_upload</span><span class="text-xs font-semibold text-on-surface">Ketuk untuk memilih atau unggah file</span><span class="text-[10px] text-on-surface-variant">PDF, JPG, PNG (Maks. 20MB)</span></label>
+</section>
+
+<!-- Ukuran Dokumen Laminating -->
+<section class="bg-surface-container-lowest rounded-2xl p-4 border border-surface-container-highest shadow-sm space-y-3">
+<div class="flex items-center gap-2 text-on-surface font-semibold text-sm">
+<span class="material-symbols-outlined text-secondary text-[18px]">crop</span>
+<span>Ukuran Dokumen</span>
+</div>
+<div class="grid grid-cols-4 gap-2">
+<button class="size-btn flex flex-col items-center justify-center py-2.5 px-1 bg-surface-container-low border border-surface-container-highest text-on-surface rounded-xl hover:bg-surface-container transition-colors" onclick="selectSize(this, 2000, 'KTP / ID Card')" type="button">
+<span class="text-xs font-bold">KTP/ID</span>
+<span class="text-[9px] text-on-surface-variant">5.4 x 8.6 cm</span>
+</button>
+<button class="size-btn flex flex-col items-center justify-center py-2.5 px-1 bg-surface-container-low border border-surface-container-highest text-on-surface rounded-xl hover:bg-surface-container transition-colors" onclick="selectSize(this, 3500, 'Foto / A5')" type="button">
+<span class="text-xs font-bold">Foto/A5</span>
+<span class="text-[9px] text-on-surface-variant">14.8 x 21 cm</span>
+</button>
+<button class="size-btn flex flex-col items-center justify-center py-2.5 px-1 bg-secondary-container text-white rounded-xl font-bold shadow-xs" onclick="selectSize(this, 5000, 'A4 Standar')" type="button">
+<span class="text-xs">A4</span>
+<span class="text-[9px] font-normal opacity-85">21 x 29.7 cm</span>
+</button>
+<button class="size-btn flex flex-col items-center justify-center py-2.5 px-1 bg-surface-container-low border border-surface-container-highest text-on-surface rounded-xl hover:bg-surface-container transition-colors" onclick="selectSize(this, 6000, 'F4 / Folio')" type="button">
+<span class="text-xs font-bold">F4/Folio</span>
+<span class="text-[9px] text-on-surface-variant">21.5 x 33 cm</span>
+</button>
+</div>
+</section>
+
+<!-- Jenis Plastik Laminating -->
+<section class="bg-surface-container-lowest rounded-2xl p-4 border border-surface-container-highest shadow-sm space-y-3">
+<div class="flex items-center gap-2 text-on-surface font-semibold text-sm">
+<span class="material-symbols-outlined text-secondary text-[18px]">palette</span>
+<span>Jenis Plastik Laminating</span>
+</div>
+<div class="space-y-2">
+<!-- Glossy (Selected) -->
+<label class="plastic-card flex items-center justify-between p-3 rounded-xl border-2 border-secondary-container bg-surface-container-low cursor-pointer transition-colors">
+<div class="flex items-center gap-2.5">
+<input checked="" class="accent-secondary-container w-4 h-4" data-addon="0" name="plastic_type" onchange="updateCalculation()" type="radio" value="glossy">
+<div>
+<div class="flex items-center gap-1.5">
+<p class="text-xs font-bold text-on-surface">Laminasi Panas Glossy</p>
+<span class="bg-secondary-container text-white text-[9px] font-semibold px-1.5 py-0.5 rounded-full">Populer</span>
+</div>
+<p class="text-[11px] text-on-surface-variant">Mengkilap jernih, tahan air maksimal</p>
+</div>
+</div>
+<span class="text-xs font-bold text-secondary">Standar</span>
+</label>
+<!-- Doff / Matte -->
+<label class="plastic-card flex items-center justify-between p-3 rounded-xl border border-surface-container-highest hover:border-secondary-container bg-surface-container-lowest cursor-pointer transition-colors">
+<div class="flex items-center gap-2.5">
+<input class="accent-secondary-container w-4 h-4" data-addon="1000" name="plastic_type" onchange="updateCalculation()" type="radio" value="doff">
+<div>
+<p class="text-xs font-bold text-on-surface">Laminasi Panas Doff / Matte</p>
+<p class="text-[11px] text-on-surface-variant">Anti-pantulan cahaya, tekstur halus</p>
+</div>
+</div>
+<span class="text-xs font-bold text-on-surface">+Rp1.000/lbr</span>
+</label>
+<!-- Laminasi Dingin -->
+<label class="plastic-card flex items-center justify-between p-3 rounded-xl border border-surface-container-highest hover:border-secondary-container bg-surface-container-lowest cursor-pointer transition-colors">
+<div class="flex items-center gap-2.5">
+<input class="accent-secondary-container w-4 h-4" data-addon="500" name="plastic_type" onchange="updateCalculation()" type="radio" value="cold">
+<div>
+<p class="text-xs font-bold text-on-surface">Laminasi Dingin / Seal Tipis</p>
+<p class="text-[11px] text-on-surface-variant">Khusus dokumen &amp; bahan sensitif panas</p>
+</div>
+</div>
+<span class="text-xs font-bold text-on-surface">+Rp500/lbr</span>
+</label>
+</div>
+</section>
+
+<!-- Jumlah Lembar -->
+<section class="bg-surface-container-lowest rounded-2xl p-4 border border-surface-container-highest shadow-sm flex items-center justify-between">
+<div>
+<h4 class="text-xs font-bold text-on-surface">Jumlah Salinan</h4>
+<p class="text-[11px] text-on-surface-variant">Kebutuhan rangkap berkas</p>
+</div>
+<div class="flex items-center gap-3 bg-surface-container-high px-2 py-1 rounded-xl">
+<button aria-label="Kurangi Lembar" class="w-7 h-7 rounded-lg bg-surface-container-lowest shadow-2xs flex items-center justify-center text-on-surface font-bold hover:bg-surface-container transition-colors" onclick="decrementQty()" type="button">-</button>
+<span class="text-sm font-bold text-on-surface min-w-[16px] text-center" id="qty-display">1</span>
+<button aria-label="Tambah Lembar" class="w-7 h-7 rounded-lg bg-surface-container-lowest shadow-2xs flex items-center justify-center text-on-surface font-bold hover:bg-surface-container transition-colors" onclick="incrementQty()" type="button">+</button>
+</div>
+</section>
+
+<!-- Catatan Tambahan -->
+<section class="bg-surface-container-lowest rounded-2xl p-4 border border-surface-container-highest shadow-sm space-y-2">
+<h4 class="text-xs font-bold text-on-surface">Catatan Tambahan</h4>
+<div class="relative">
+<input class="w-full text-xs text-on-surface bg-surface-container-low border border-surface-container-highest rounded-xl px-3 py-2.5 pr-8 focus:outline-none focus:border-secondary" id="order-notes" placeholder="Contoh: Sertifikat asli jangan sampai bergelembung ya kak" type="text" value="Mohon laminating rapi tanpa gelembung ya kak">
+<span class="material-symbols-outlined text-outline text-[18px] absolute right-2.5 top-2.5">edit_note</span>
+</div>
+</section>
+</main>
+<!-- Sticky Bottom Bar (Estimasi Harga & CTA Tambah ke Keranjang) -->
+<footer class="fixed bottom-0 left-0 right-0 z-40 bg-surface-container-lowest/95 backdrop-blur-md border-t border-surface-container-highest p-4 max-w-lg mx-auto shadow-lg">
+<div class="flex items-center justify-between mb-2">
+<span class="text-xs text-on-surface-variant font-medium">Total Biaya</span>
+<span class="text-lg font-extrabold text-primary-container" id="total-price-display">Rp5.000</span>
+</div>
+<button class="w-full bg-primary-container hover:bg-[#e05e00] active:scale-95 transition-all text-white font-bold py-3.5 px-4 rounded-xl flex items-center justify-center gap-2 shadow-md" onclick="handleAddToCart()" type="button">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+<span>+ Tambahkan ke Keranjang</span>
+</button>
+</footer>
+</div>
+<!-- Interactive Logic for Pricing, Stepper, and Card Selection -->
+<script>
+    let basePricePerSheet = 5000;
+    let plasticAddonPerSheet = 0;
+    let quantity = 1;
+
+    function formatRupiah(number) {
+      return 'Rp' + number.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+    }
+
+    function updateCalculation() {
+      // Find selected plastic addon
+      const checkedPlastic = document.querySelector('input[name="plastic_type"]:checked');
+      if (checkedPlastic) {
+        plasticAddonPerSheet = parseInt(checkedPlastic.dataset.addon || "0", 10);
+      }
+
+      // Update highlight styles on plastic cards
+      document.querySelectorAll('.plastic-card').forEach(card => {
+        const input = card.querySelector('input');
+        if (input.checked) {
+          card.classList.add('border-secondary-container', 'border-2');
+          card.classList.remove('border-surface-container-highest', 'border');
+        } else {
+          card.classList.remove('border-secondary-container', 'border-2');
+          card.classList.add('border-surface-container-highest', 'border');
+        }
+      });
+
+      // Update finishing card borders
+      document.querySelectorAll('.finishing-card').forEach(card => {
+        const input = card.querySelector('input');
+        if (input.checked) {
+          card.classList.add('border-secondary-container', 'border-2');
+          card.classList.remove('border-surface-container-highest', 'border');
+        } else {
+          card.classList.remove('border-secondary-container', 'border-2');
+          card.classList.add('border-surface-container-highest', 'border');
+        }
+      });
+
+      // Update submission method borders
+      document.querySelectorAll('.delivery-option').forEach(card => {
+        const input = card.querySelector('input');
+        if (input.checked) {
+          card.classList.add('border-secondary-container', 'border-2');
+          card.classList.remove('border-surface-container-highest', 'border');
+        } else {
+          card.classList.remove('border-secondary-container', 'border-2');
+          card.classList.add('border-surface-container-highest', 'border');
+        }
+      });
+
+      const total = (basePricePerSheet + plasticAddonPerSheet) * quantity;
+      document.getElementById('total-price-display').innerText = formatRupiah(total);
+    }
+
+    function selectSize(element, price, label) {
+      basePricePerSheet = price;
+      
+      // Remove active class from all size buttons
+      document.querySelectorAll('.size-btn').forEach(btn => {
+        btn.classList.remove('border-secondary-container', 'border-2', 'shadow-sm');
+        btn.classList.add('border-surface-container-highest', 'border');
+      });
+
+      // Activate clicked button
+      element.classList.remove('border-surface-container-highest', 'border');
+      element.classList.add('border-secondary-container', 'border-2', 'shadow-sm');
+
+      document.getElementById('selected-size-label').innerText = label;
+      updateCalculation();
+    }
+
+    function incrementQty() {
+      quantity++;
+      document.getElementById('qty-display').innerText = quantity;
+      updateCalculation();
+    }
+
+    function decrementQty() {
+      if (quantity > 1) {
+        quantity--;
+        document.getElementById('qty-display').innerText = quantity;
+        updateCalculation();
+      }
+    }
+
+    // Attach listeners to interactive radio cards
+    document.querySelectorAll('input[name="finishing_cut"]').forEach(radio => {
+      radio.addEventListener('change', updateCalculation);
+    });
+
+    document.querySelectorAll('input[name="submission_method"]').forEach(radio => {
+      radio.addEventListener('change', updateCalculation);
+    });
+
+    function handleAddToCart() {
+      const btn = event.currentTarget;
+      const originalText = btn.innerHTML;
+      btn.innerHTML = `<span class="material-symbols-outlined animate-spin" data-icon="progress_activity">progress_activity</span><span>Memasukkan...</span>`;
+      btn.disabled = true;
+
+      setTimeout(() => {
+        btn.innerHTML = `<span class="material-symbols-outlined" data-icon="check_circle">check_circle</span><span>Berhasil Masuk Keranjang!</span>`;
+        btn.classList.remove('bg-primary-container');
+        btn.classList.add('bg-tertiary');
+        
+        setTimeout(() => {
+          btn.innerHTML = originalText;
+          btn.classList.add('bg-primary-container');
+          btn.classList.remove('bg-tertiary');
+          btn.disabled = false;
+        }, 1800);
+      }, 700);
+    }
+
+    // Initial run
+    updateCalculation();
+  </script>
+
+
+
+
+</body></html>

@@ -1,0 +1,998 @@
+<!DOCTYPE html><html class="light" lang="id"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Cetak Banner, Poster, Spanduk &amp; Backdrop - Kelar.in</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Verbatim Tailwind Config -->
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-secondary-container": "#fefcff",
+            "on-primary-container": "#572000",
+            "surface-container-low": "#f2f3ff",
+            "on-secondary": "#ffffff",
+            "on-surface-variant": "#5a4136",
+            "surface-tint": "#a04100",
+            "outline": "#8e7164",
+            "on-surface": "#131b2e",
+            "outline-variant": "#e2bfb0",
+            "surface-container": "#eaedff",
+            "tertiary-container": "#36aa9d",
+            "on-error-container": "#93000a",
+            "error-container": "#ffdad6",
+            "on-secondary-fixed-variant": "#003ea8",
+            "surface-variant": "#dae2fd",
+            "surface-container-highest": "#dae2fd",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-high": "#e2e7ff",
+            "surface-bright": "#faf8ff",
+            "tertiary-fixed": "#89f5e7",
+            "secondary-container": "#316bf3",
+            "on-primary-fixed": "#351000",
+            "inverse-primary": "#ffb693",
+            "tertiary-fixed-dim": "#6bd8cb",
+            "on-tertiary-container": "#003833",
+            "on-background": "#131b2e",
+            "primary-fixed-dim": "#ffb693",
+            "secondary": "#0051d5",
+            "on-primary-fixed-variant": "#7a3000",
+            "secondary-fixed-dim": "#b4c5ff",
+            "background": "#faf8ff",
+            "primary-container": "#ff6b00",
+            "error": "#ba1a1a",
+            "inverse-on-surface": "#eef0ff",
+            "on-secondary-fixed": "#00174b",
+            "tertiary": "#006a61",
+            "on-error": "#ffffff",
+            "on-tertiary-fixed": "#00201d",
+            "primary": "#a04100",
+            "secondary-fixed": "#dbe1ff",
+            "surface-dim": "#d2d9f4",
+            "on-tertiary": "#ffffff",
+            "surface": "#faf8ff",
+            "inverse-surface": "#283044",
+            "primary-fixed": "#ffdbcc",
+            "on-primary": "#ffffff",
+            "on-tertiary-fixed-variant": "#005049"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "1rem",
+            "gutter": "1rem",
+            "space-xl": "1.5rem",
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem",
+            "space-md": "0.75rem",
+            "margin": "1rem"
+          },
+          "fontFamily": {
+            "headline-md": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "headline-xl": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "headline-sm": ["17px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+            "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }],
+            "headline-lg": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "400" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "headline-xl": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.03em", "fontWeight": "800" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    .custom-scroll::-webkit-scrollbar {
+      display: none;
+    }
+    .custom-scroll {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface antialiased min-h-screen flex justify-center selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Mobile Viewport Container (Max 640px) -->
+<main class="w-full max-w-lg bg-surface flex flex-col min-h-screen relative shadow-sm pb-36">
+<!-- Header Navigation -->
+<header class="sticky top-0 z-40 bg-surface-container-lowest/95 backdrop-blur-md px-4 py-3.5 border-b border-surface-container shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<button aria-label="Kembali" class="text-on-surface hover:text-primary transition-colors active:scale-95 flex items-center justify-center p-1" type="button">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<div class="w-9 h-9 flex items-center justify-center text-primary-container shrink-0"><svg class="w-5 h-5 text-primary-container" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="3" width="10" height="18" rx="2"></rect><line x1="6.5" y1="11.5" x2="16.5" y2="11.5"></line><path d="M16.5 9.5 C17.8 9.5 17.8 13.5 16.5 13.5"></path></svg></div><h1 class="text-headline-sm font-headline-sm text-on-surface tracking-tight">Cetak Banner, Poster, Spanduk &amp; Backdrop</h1>
+</div>
+<button aria-label="Keranjang Belanja" class="relative p-2 text-primary-container hover:opacity-80 active:scale-95 transition-all flex items-center justify-center" type="button">
+<span class="material-symbols-outlined text-[26px]">shopping_cart</span>
+<span class="absolute top-1 right-1 w-4 h-4 bg-primary-container text-white text-[10px] font-bold rounded-full flex items-center justify-center leading-none">3</span>
+</button>
+</header>
+<!-- Content Sections -->
+<div class="p-4 space-y-6">
+<!-- Section 1: Pilihan Kategori Produk (Tab Selector 4 Opsi) -->
+<section aria-labelledby="category-heading">
+<h2 class="sr-only" id="category-heading">Kategori Produk Cetak</h2>
+<div class="p-1 bg-surface-container-low rounded-xl flex items-center gap-1 shadow-inner">
+<button class="flex-1 py-2 px-2 rounded-lg flex items-center justify-center gap-1 text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all duration-150" id="tab-poster" onclick="switchCategory('poster')" type="button">
+<span class="material-symbols-outlined text-[17px]">photo_size_select_actual</span>
+<span>Poster</span>
+</button>
+<button class="flex-1 py-2 px-2 rounded-lg flex items-center justify-center gap-1 bg-surface-container-lowest text-primary-container shadow-sm font-label-md text-label-md transition-all duration-150" id="tab-spanduk" onclick="switchCategory('spanduk')" type="button">
+<span class="material-symbols-outlined text-[17px]">view_carousel</span>
+<span>Spanduk</span>
+</button>
+<button class="flex-1 py-2 px-2 rounded-lg flex items-center justify-center gap-1 text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all duration-150" id="tab-banner" onclick="switchCategory('banner')" type="button">
+<span class="material-symbols-outlined text-[17px]">crop_portrait</span>
+<span>Banner</span>
+</button>
+<button class="flex-1 py-2 px-2 rounded-lg flex items-center justify-center gap-1 text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all duration-150" id="tab-backdrop" onclick="switchCategory('backdrop')" type="button">
+<span class="material-symbols-outlined text-[17px]">table_bar</span>
+<span>Backdrop</span>
+</button>
+</div>
+</section>
+<!-- Section 2: Upload File Desain Resolusi Tinggi -->
+<section class="bg-surface-container-lowest p-4 rounded-xl border border-surface-container shadow-sm space-y-3.5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">cloud_upload</span>
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Unggah Berkas Desain</h3>
+</div>
+</div>
+<!-- Warning Callout Box -->
+<div class="p-3 bg-surface-container-low rounded-lg border-l-4 border-primary-container flex items-start gap-2.5">
+<span class="material-symbols-outlined text-primary-container text-[20px] shrink-0 mt-0.5">info</span>
+<p class="text-body-sm font-body-sm text-on-surface-variant leading-relaxed">
+            Pastikan resolusi minimal <strong class="text-on-surface font-semibold">150-300 DPI</strong> dan mode warna <strong class="text-on-surface font-semibold">CMYK</strong> agar cetakan tidak pecah atau meleset warna.
+          </p>
+</div>
+<!-- File Active State Pill / Card -->
+<div class="p-3.5 bg-surface-bright rounded-xl border border-surface-container flex items-center justify-between gap-3">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-11 h-11 rounded-lg bg-surface-container flex items-center justify-center text-primary-container shrink-0">
+<span class="material-symbols-outlined text-[26px]">picture_as_pdf</span>
+</div>
+<div class="min-w-0">
+<p class="text-label-lg font-label-lg text-on-surface truncate">Poster_Sayembara_Arsi_A1.pdf</p>
+<div class="flex items-center gap-2 mt-0.5">
+<span class="text-body-sm font-body-sm text-outline">38 MB</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="text-body-sm font-body-sm text-tertiary font-semibold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+                  Siap Cetak
+                </span>
+</div>
+</div>
+</div>
+<button class="px-2.5 py-1.5 rounded-lg border border-surface-container text-body-sm font-label-md text-on-surface hover:bg-surface-container active:scale-95 transition-transform duration-150 shrink-0" title="Ganti Berkas" type="button">
+            Ganti
+          </button>
+</div>
+<!-- Drag & Drop Alternate Area -->
+<div class="border-2 border-dashed border-surface-container-highest rounded-xl p-3 text-center hover:border-secondary transition-colors cursor-pointer bg-surface-container-low/50">
+<p class="text-label-md font-label-md text-secondary flex items-center justify-center gap-1.5">
+<span class="material-symbols-outlined text-[18px]">add_circle</span>
+            Tambahkan berkas
+          </p>
+<p class="text-label-sm font-label-sm text-outline mt-0.5">Format didukung: PDF, TIFF, JPG, CDR, AI (Maks 250MB)</p>
+</div>
+</section>
+<!-- Section 3: Pilihan Bahan & Media Cetak (Dinamis per Kategori) -->
+<section class="space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[20px]">layers</span>
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Pilihan Bahan &amp; Media Cetak</h3>
+</div>
+</div>
+<!-- Materials Container: Switchable content based on category -->
+<div id="materials-wrapper">
+<!-- Material POSTER -->
+<div class="space-y-2.5 hidden" id="material-poster">
+<label class="relative flex items-start gap-3 p-3.5 rounded-xl border-2 border-primary-container bg-surface-container-lowest cursor-pointer shadow-sm transition-all duration-150">
+<input checked="" class="mt-1 w-4 h-4 text-primary-container border-outline focus:ring-primary-container" name="material-poster" type="radio" value="albatros">
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="text-label-lg font-label-lg text-on-surface font-semibold">Albatros Matte / Luster</span>
+<span class="text-label-sm font-label-sm bg-primary-fixed text-on-primary-fixed px-2 py-0.5 rounded-full font-bold">Rekomendasi Arsi</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-1 leading-snug">
+          Anti sobek, tahan air, permukaan halus tanpa pantulan cahaya. Sangat mewah untuk pameran &amp; sidang tugas akhir.
+        </p>
+<div class="mt-2 flex items-center gap-3 text-label-sm font-label-sm text-outline">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[15px] text-tertiary">verified</span> Tinta Pigment UV</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[15px] text-tertiary">water_drop</span> Water Resistant</span>
+</div>
+</div>
+</label>
+<label class="relative flex items-start gap-3 p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest hover:border-outline-variant cursor-pointer transition-all duration-150">
+<input class="mt-1 w-4 h-4 text-primary-container border-outline focus:ring-primary-container" name="material-poster" type="radio" value="art_carton">
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="text-label-lg font-label-lg text-on-surface font-semibold">Art Paper / Art Carton 260gsm</span>
+<span class="text-label-md font-label-md text-on-surface font-bold">Rp35.000 /m²</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-1 leading-snug">
+          Permukaan semi-gloss halus &amp; tajam dengan warna kontras pekat. Cocok untuk display grafis &amp; portofolio presentasi.
+        </p>
+</div>
+</label>
+<label class="relative flex items-start gap-3 p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest hover:border-outline-variant cursor-pointer transition-all duration-150">
+<input class="mt-1 w-4 h-4 text-primary-container border-outline focus:ring-primary-container" name="material-poster" type="radio" value="photo_paper">
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="text-label-lg font-label-lg text-on-surface font-semibold">Photo Paper Glossy 230gsm</span>
+<span class="text-label-md font-label-md text-on-surface font-bold">Rp45.000 /m²</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-1 leading-snug">
+          Kilap ekstra dengan rentang warna sangat hidup, rendering detail tinggi untuk fotografi arsitektur &amp; visualisasi 3D.
+        </p>
+</div>
+</label>
+<label class="relative flex items-start gap-3 p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest hover:border-outline-variant cursor-pointer transition-all duration-150">
+<input class="mt-1 w-4 h-4 text-primary-container border-outline focus:ring-primary-container" name="material-poster" type="radio" value="luster_satin">
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="text-label-lg font-label-lg text-on-surface font-semibold">Luster Premium Satin 260gsm</span>
+<span class="text-label-md font-label-md text-on-surface font-bold">Rp55.000 /m²</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-1 leading-snug">
+          Tekstur kulit jeruk mikro halus, standar kurasi pameran galeri seni dan presentasi karya profesional kelas atas.
+        </p>
+</div>
+</label>
+</div>
+<!-- Material SPANDUK -->
+<div class="space-y-2.5" id="material-spanduk">
+<label class="relative flex items-start gap-3 p-3.5 rounded-xl border-2 border-primary-container bg-surface-container-lowest cursor-pointer shadow-sm transition-all duration-150">
+<input checked="" class="mt-1 w-4 h-4 text-primary-container border-outline focus:ring-primary-container" name="material-spanduk" type="radio" value="flexi_standard">
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="text-label-lg font-label-lg text-on-surface font-semibold">Flexi Standard 280gr</span>
+<span class="text-label-md font-label-md text-on-surface font-bold">Rp22.000 /m²</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-1 leading-snug">
+          Bahan spanduk terpal ekonomis untuk promosi outdoor singkat, baksos kampus, dan spanduk selamat datang event.
+        </p>
+</div>
+</label>
+<label class="relative flex items-start gap-3 p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest hover:border-outline-variant cursor-pointer transition-all duration-150">
+<input class="mt-1 w-4 h-4 text-primary-container border-outline focus:ring-primary-container" name="material-spanduk" type="radio" value="flexi_korcin">
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="text-label-lg font-label-lg text-on-surface font-semibold">Flexi Korcin 440gr</span>
+<span class="text-label-md font-label-md text-on-surface font-bold">Rp48.000 /m²</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-1 leading-snug">
+          Ekstra tebal &amp; kuat, serat rapat, tahan angin kencang &amp; panas hujan luar ruangan jangka panjang.
+        </p>
+</div>
+</label>
+<label class="relative flex items-start gap-3 p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest hover:border-outline-variant cursor-pointer transition-all duration-150">
+<input class="mt-1 w-4 h-4 text-primary-container border-outline focus:ring-primary-container" name="material-spanduk" type="radio" value="flexi_jerman">
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="text-label-lg font-label-lg text-on-surface font-semibold">Flexi Jerman 510gr</span>
+<span class="text-label-md font-label-md text-on-surface font-bold">Rp75.000 /m²</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-1 leading-snug">
+          Super premium, serat sangat halus, warna pekat tahan lama hingga bertahun-tahun di cuaca ekstrem.
+        </p>
+</div>
+</label>
+</div>
+<!-- Material BANNER -->
+<div class="space-y-2.5 hidden" id="material-banner">
+<label class="relative flex items-start gap-3 p-3.5 rounded-xl border-2 border-primary-container bg-surface-container-lowest cursor-pointer shadow-sm transition-all duration-150">
+<input checked="" class="mt-1 w-4 h-4 text-primary-container border-outline focus:ring-primary-container" name="material-banner" type="radio" value="albatros_banner">
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="text-label-lg font-label-lg text-on-surface font-semibold">Albatros Matte Luster</span>
+<span class="text-label-sm font-label-sm bg-primary-fixed text-on-primary-fixed px-2 py-0.5 rounded-full font-bold">Pilihan Utama</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-1 leading-snug">
+          Halus elegan, anti gulung (anti-curling) di kedua tepi banner saat terpasang pada rangka berdiri.
+        </p>
+</div>
+</label>
+<label class="relative flex items-start gap-3 p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest hover:border-outline-variant cursor-pointer transition-all duration-150">
+<input class="mt-1 w-4 h-4 text-primary-container border-outline focus:ring-primary-container" name="material-banner" type="radio" value="flexi_korea_banner">
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="text-label-lg font-label-lg text-on-surface font-semibold">Flexi Korea 440gr</span>
+<span class="text-label-md font-label-md text-on-surface font-bold">Rp45.000</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-1 leading-snug">
+          Tebal, kencang, tidak mudah tembus cahaya dan tahan gores untuk pemakaian berulang di event kampus.
+        </p>
+</div>
+</label>
+<label class="relative flex items-start gap-3 p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest hover:border-outline-variant cursor-pointer transition-all duration-150">
+<input class="mt-1 w-4 h-4 text-primary-container border-outline focus:ring-primary-container" name="material-banner" type="radio" value="luster_satin_banner">
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="text-label-lg font-label-lg text-on-surface font-semibold">Luster Satin + Laminasi Doff</span>
+<span class="text-label-md font-label-md text-on-surface font-bold">Rp65.000</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-1 leading-snug">
+          Tampilan eksklusif kelas booth pameran internasional, bebas silau sorot lampu panggung.
+        </p>
+</div>
+</label>
+</div>
+<!-- Material BACKDROP -->
+<div class="space-y-2.5 hidden" id="material-backdrop">
+<label class="relative flex items-start gap-3 p-3.5 rounded-xl border-2 border-primary-container bg-surface-container-lowest cursor-pointer shadow-sm transition-all duration-150">
+<input checked="" class="mt-1 w-4 h-4 text-primary-container border-outline focus:ring-primary-container" name="material-backdrop" type="radio" value="flexi_korcin_backdrop">
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="text-label-lg font-label-lg text-on-surface font-semibold">Flexi Korcin 440gr Anti-Refleksi / Doff</span>
+
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-1 leading-snug">
+          Optimal untuk dokumentasi foto panggung &amp; seminar. Permukaan doff meredam pantulan lampu blitz kamera.
+        </p>
+</div>
+</label>
+<label class="relative flex items-start gap-3 p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest hover:border-outline-variant cursor-pointer transition-all duration-150">
+<input class="mt-1 w-4 h-4 text-primary-container border-outline focus:ring-primary-container" name="material-backdrop" type="radio" value="flexi_jerman_backdrop">
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="text-label-lg font-label-lg text-on-surface font-semibold">Flexi Jerman 510gr Heavy Duty</span>
+<span class="text-label-md font-label-md text-on-surface font-bold">Rp75.000 /m²</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-1 leading-snug">
+          Sangat kuat untuk bentangan lebar panggung utama tanpa lendut atau kerutan di rangka rigging.
+        </p>
+</div>
+</label>
+<label class="relative flex items-start gap-3 p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest hover:border-outline-variant cursor-pointer transition-all duration-150">
+<input class="mt-1 w-4 h-4 text-primary-container border-outline focus:ring-primary-container" name="material-backdrop" type="radio" value="kain_tekstil">
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="text-label-lg font-label-lg text-on-surface font-semibold">Bahan Kain Tekstil Seamless</span>
+<span class="text-label-md font-label-md text-on-surface font-bold">Rp95.000 /m²</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-1 leading-snug">
+          Kain matte khusus backdrop panggung premium, ringan, bisa dilipat tanpa bekas lipatan permanen.
+        </p>
+</div>
+</label>
+</div>
+</div>
+</section>
+<!-- Section 4: Dimensi & Ukuran (Interaktif Dinamis per Kategori) -->
+<section class="space-y-3.5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">straighten</span>
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Dimensi &amp; Ukuran</h3>
+</div>
+</div>
+<!-- Dimension Content for POSTER: Proporsi Visual ISO Seri A Rasio 1 : 1.414 Berjenjang Proporsional -->
+<div class="space-y-2.5 hidden" id="dimension-poster">
+<div class="grid grid-cols-2 gap-2.5 items-stretch">
+<!-- Poster A3 (Terkecil) -->
+<div class="size-card p-3 rounded-xl border border-surface-container bg-surface-container-lowest cursor-pointer hover:border-outline-variant transition-all flex flex-col items-center justify-between text-center" onclick="selectDimensionCard(this, 25000)">
+<div class="h-24 w-full flex items-center justify-center">
+<div class="w-[32px] h-[45px] rounded bg-surface-container-low border-2 border-dashed border-outline-variant flex items-center justify-center shadow-inner transition-transform">
+<span class="text-[11px] font-bold text-outline">A3</span>
+</div>
+</div>
+<div class="w-full">
+<span class="text-label-lg font-label-lg text-on-surface">A3</span>
+<span class="text-body-sm text-outline mt-0.5 block">29.7 x 42 cm</span>
+<span class="text-label-sm font-semibold text-primary mt-1 block">Rp25.000</span>
+</div>
+</div>
+<!-- Poster A2 (Ukuran menengah kecil) -->
+<div class="size-card p-3 rounded-xl border border-surface-container bg-surface-container-lowest cursor-pointer hover:border-outline-variant transition-all flex flex-col items-center justify-between text-center" onclick="selectDimensionCard(this, 38000)">
+<div class="h-24 w-full flex items-center justify-center">
+<div class="w-[42px] h-[59px] rounded bg-surface-container-low border-2 border-dashed border-outline-variant flex items-center justify-center shadow-inner transition-transform">
+<span class="text-[12px] font-bold text-outline">A2</span>
+</div>
+</div>
+<div class="w-full">
+<span class="text-label-lg font-label-lg text-on-surface">A2</span>
+<span class="text-body-sm text-outline mt-0.5 block">42 x 59.4 cm</span>
+<span class="text-label-sm font-semibold text-primary mt-1 block">Rp38.000</span>
+</div>
+</div>
+<!-- Poster A1 (Active Default - Proporsi Portrait 1:1.414 Mewah) -->
+<div class="size-card p-3 rounded-xl border-2 border-primary-container bg-surface-container-lowest ring-2 ring-primary-container/20 cursor-pointer transition-all flex flex-col items-center justify-between text-center" onclick="selectDimensionCard(this, 65000)">
+<div class="h-24 w-full flex items-center justify-center">
+<div class="w-[52px] h-[74px] rounded bg-primary-fixed/30 border-2 border-primary-container flex items-center justify-center shadow-inner transition-transform">
+<span class="text-[13px] font-bold text-primary-container">A1</span>
+</div>
+</div>
+<div class="w-full">
+<span class="text-label-lg font-label-lg text-primary-container font-bold">A1</span>
+<span class="text-body-sm text-primary-container font-medium mt-0.5 block">59.4 x 84.1 cm</span>
+<span class="text-label-sm font-bold text-primary mt-1 block">Rp65.000</span>
+</div>
+</div>
+<!-- Poster A0 (Ukuran Terbesar Proporsional 1:1.414) -->
+<div class="size-card p-3 rounded-xl border border-surface-container bg-surface-container-lowest cursor-pointer hover:border-outline-variant transition-all flex flex-col items-center justify-between text-center" onclick="selectDimensionCard(this, 120000)">
+<div class="h-24 w-full flex items-center justify-center">
+<div class="w-[62px] h-[88px] rounded bg-surface-container-low border-2 border-dashed border-outline-variant flex items-center justify-center shadow-inner transition-transform">
+<span class="text-[14px] font-bold text-outline">A0</span>
+</div>
+</div>
+<div class="w-full">
+<span class="text-label-lg font-label-lg text-on-surface">A0</span>
+<span class="text-body-sm text-outline mt-0.5 block">84.1 x 118.9 cm</span>
+<span class="text-label-sm font-semibold text-primary mt-1 block">Rp120.000</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Dimension Content for SPANDUK -->
+<div class="space-y-2.5" id="dimension-spanduk">
+<div class="grid grid-cols-1 gap-2.5">
+<!-- Horizontal Banner -->
+<div class="size-card p-3.5 rounded-xl border-2 border-primary-container bg-surface-container-lowest ring-2 ring-primary-container/20 cursor-pointer transition-all flex items-center gap-3.5" onclick="selectDimensionCard(this, 66000)">
+<div class="w-24 h-12 rounded bg-primary-fixed/30 border-2 border-primary-container flex items-center justify-center shrink-0 shadow-inner">
+<span class="text-[10px] font-bold text-primary-container tracking-wider">3 : 1</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center justify-between gap-4">
+<span class="text-label-lg font-label-lg text-primary-container font-bold">Horizontal (Landscape)</span>
+<span class="text-label-md font-bold text-primary">Rp66.000</span>
+</div>
+<span class="text-body-sm text-on-surface-variant block mt-0.5">300 x 100 cm (Standar Rentang Panggung/Jalan)</span>
+</div>
+</div>
+<!-- Vertical Banner -->
+<div class="size-card p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest cursor-pointer hover:border-outline-variant transition-all flex items-center gap-3.5" onclick="selectDimensionCard(this, 44000)">
+<div class="w-14 h-20 rounded bg-surface-container-low border-2 border-dashed border-outline-variant flex items-center justify-center shrink-0 shadow-inner">
+<span class="text-[10px] font-bold text-outline tracking-wider">1 : 2</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="text-label-lg font-label-lg text-on-surface font-semibold">Vertikal (Portrait)</span>
+<span class="text-label-md font-bold text-primary">Rp44.000</span>
+</div>
+<span class="text-body-sm text-on-surface-variant block mt-0.5">100 x 200 cm (Spanduk Tiang / Gapura)</span>
+</div>
+</div>
+<!-- Custom Banner (Teks "Hitung Otomatis" dihapus) -->
+<div class="size-card p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest cursor-pointer hover:border-outline-variant transition-all" onclick="selectDimensionCard(this, 50000)">
+<div class="flex items-center gap-3.5">
+<div class="w-16 h-12 rounded bg-surface-container-low border-2 border-dashed border-outline-variant flex items-center justify-center shrink-0 shadow-inner">
+<span class="material-symbols-outlined text-[20px] text-outline">tune</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="text-label-lg font-label-lg text-on-surface font-semibold">Custom (Atur Sendiri)</span>
+</div>
+<span class="text-body-sm text-on-surface-variant block mt-0.5">Bebas tentukan panjang &amp; lebar sesuai luas area</span>
+</div>
+</div>
+<div class="mt-3 pt-3 border-t border-surface-container grid grid-cols-2 gap-2.5">
+<div>
+<label class="block text-[11px] font-semibold text-outline mb-1">Panjang (m)</label>
+<input class="w-full h-9 px-2.5 bg-surface-container-low border border-surface-container rounded-lg text-body-sm font-body-md text-on-surface focus:outline-none focus:border-secondary" placeholder="3.0" type="number" value="3.0">
+</div>
+<div>
+<label class="block text-[11px] font-semibold text-outline mb-1">Lebar (m)</label>
+<input class="w-full h-9 px-2.5 bg-surface-container-low border border-surface-container rounded-lg text-body-sm font-body-md text-on-surface focus:outline-none focus:border-secondary" placeholder="1.0" type="number" value="1.0">
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Dimension Content for BANNER -->
+<div class="space-y-2.5 hidden" id="dimension-banner">
+<div class="grid grid-cols-1 gap-2.5">
+<!-- Mini X-Banner -->
+<div class="size-card p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest cursor-pointer hover:border-outline-variant transition-all flex items-center gap-3.5" onclick="selectDimensionCard(this, 25000)">
+<div class="w-12 h-16 rounded bg-surface-container-low border-2 border-dashed border-outline-variant flex flex-col items-center justify-center shrink-0 shadow-inner">
+<span class="material-symbols-outlined text-[16px] text-outline">table_restaurant</span>
+<span class="text-[9px] font-bold text-outline mt-0.5">Meja</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="text-label-lg font-label-lg text-on-surface font-semibold">Mini X-Banner</span>
+<span class="text-label-md font-bold text-primary">Rp25.000</span>
+</div>
+<span class="text-body-sm text-on-surface-variant block mt-0.5">25 x 40 cm (Display meja registrasi/kasir)</span>
+</div>
+</div>
+<!-- X-Banner Standar (Default Active) -->
+<div class="size-card p-3.5 rounded-xl border-2 border-primary-container bg-surface-container-lowest ring-2 ring-primary-container/20 cursor-pointer transition-all flex items-center gap-3.5" onclick="selectDimensionCard(this, 55000)">
+<div class="w-12 h-20 rounded bg-primary-fixed/30 border-2 border-primary-container flex flex-col items-center justify-center shrink-0 shadow-inner">
+<span class="material-symbols-outlined text-[18px] text-primary-container">close</span>
+<span class="text-[9px] font-bold text-primary-container mt-0.5">Kaki X</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="text-label-lg font-label-lg text-primary-container font-bold">X-Banner</span>
+<span class="text-label-md font-bold text-primary">Rp55.000</span>
+</div>
+<span class="text-body-sm text-on-surface-variant block mt-0.5">60 x 160 cm (Standing display standar)</span>
+</div>
+</div>
+<!-- Y-Banner -->
+<div class="size-card p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest cursor-pointer hover:border-outline-variant transition-all flex items-center gap-3.5" onclick="selectDimensionCard(this, 65000)">
+<div class="w-12 h-20 rounded bg-surface-container-low border-2 border-dashed border-outline-variant flex flex-col items-center justify-center shrink-0 shadow-inner">
+<span class="material-symbols-outlined text-[18px] text-outline">navigation</span>
+<span class="text-[9px] font-bold text-outline mt-0.5">Kaki Y</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="text-label-lg font-label-lg text-on-surface font-semibold">Y-Banner</span>
+<span class="text-label-md font-bold text-primary">Rp65.000</span>
+</div>
+<span class="text-body-sm text-on-surface-variant block mt-0.5">60 x 160 cm (Konstruksi kaki tripod Y lebih kokoh)</span>
+</div>
+</div>
+<!-- Roll Up Banner -->
+<div class="size-card p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest cursor-pointer hover:border-outline-variant transition-all flex items-center gap-3.5" onclick="selectDimensionCard(this, 95000)">
+<div class="w-12 h-20 rounded bg-surface-container-low border-2 border-dashed border-outline-variant flex flex-col items-center justify-center shrink-0 shadow-inner">
+<span class="material-symbols-outlined text-[18px] text-outline">stay_current_portrait</span>
+<span class="text-[9px] font-bold text-outline mt-0.5">Roll Up</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="text-label-lg font-label-lg text-on-surface font-semibold">Roll-Up Banner</span>
+<span class="text-label-md font-bold text-primary">Rp95.000</span>
+</div>
+<span class="text-body-sm text-on-surface-variant block mt-0.5">60 x 160 cm / 80 x 200 cm (Aluminium roll-up otomatis)</span>
+</div>
+</div>
+<!-- Tripod Banner -->
+<div class="size-card p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest cursor-pointer hover:border-outline-variant transition-all flex items-center gap-3.5" onclick="selectDimensionCard(this, 85000)">
+<div class="w-12 h-20 rounded bg-surface-container-low border-2 border-dashed border-outline-variant flex flex-col items-center justify-center shrink-0 shadow-inner">
+<span class="material-symbols-outlined text-[18px] text-outline">accessibility</span>
+<span class="text-[9px] font-bold text-outline mt-0.5">Tripod</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="text-label-lg font-label-lg text-on-surface font-semibold">Tripod Banner (2 Sisi)</span>
+<span class="text-label-md font-bold text-primary">Rp85.000</span>
+</div>
+<span class="text-body-sm text-on-surface-variant block mt-0.5">60 x 80 cm (Bisa display poster bolak-balik)</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Dimension Content for BACKDROP -->
+<div class="space-y-2.5 hidden" id="dimension-backdrop">
+<div class="grid grid-cols-1 gap-2.5">
+<!-- Kecil -->
+<div class="size-card p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest cursor-pointer hover:border-outline-variant transition-all flex items-center gap-3.5" onclick="selectDimensionCard(this, 120000)">
+<div class="w-16 h-16 rounded bg-surface-container-low border-2 border-dashed border-outline-variant flex flex-col items-center justify-center shrink-0 shadow-inner">
+<span class="material-symbols-outlined text-[18px] text-outline">crop_square</span>
+<span class="text-[9px] font-bold text-outline mt-0.5">2x2m</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="text-label-lg font-label-lg text-on-surface font-semibold">Kecil (Photobooth)</span>
+<span class="text-label-md font-bold text-primary">Rp120.000</span>
+</div>
+<span class="text-body-sm text-on-surface-variant block mt-0.5">200 x 200 cm (Photobooth sudut / stand pameran)</span>
+</div>
+</div>
+<!-- Sedang (Default Active) -->
+<div class="size-card p-3.5 rounded-xl border-2 border-primary-container bg-surface-container-lowest ring-2 ring-primary-container/20 cursor-pointer transition-all flex items-center gap-3.5" onclick="selectDimensionCard(this, 225000)">
+<div class="w-20 h-16 rounded bg-primary-fixed/30 border-2 border-primary-container flex flex-col items-center justify-center shrink-0 shadow-inner">
+<span class="material-symbols-outlined text-[18px] text-primary-container">aspect_ratio</span>
+<span class="text-[9px] font-bold text-primary-container mt-0.5">3x2.5m</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="text-label-lg font-label-lg text-primary-container font-bold">Sedang (Seminar &amp; Sidang)</span>
+<span class="text-label-md font-bold text-primary">Rp225.000</span>
+</div>
+<span class="text-body-sm text-on-surface-variant block mt-0.5">300 x 250 cm (Panggung seminar &amp; workshop)</span>
+</div>
+</div>
+<!-- Besar -->
+<div class="size-card p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest cursor-pointer hover:border-outline-variant transition-all flex items-center gap-3.5" onclick="selectDimensionCard(this, 360000)">
+<div class="w-24 h-16 rounded bg-surface-container-low border-2 border-dashed border-outline-variant flex flex-col items-center justify-center shrink-0 shadow-inner">
+<span class="material-symbols-outlined text-[18px] text-outline">theaters</span>
+<span class="text-[9px] font-bold text-outline mt-0.5">4x3m</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="text-label-lg font-label-lg text-on-surface font-semibold">Besar (Panggung Megah)</span>
+<span class="text-label-md font-bold text-primary">Rp360.000</span>
+</div>
+<span class="text-body-sm text-on-surface-variant block mt-0.5">400 x 300 cm (Auditorium &amp; panggung konser kampus)</span>
+</div>
+</div>
+<!-- Custom Backdrop (Teks "Hitung Otomatis" dihapus) -->
+<div class="size-card p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest cursor-pointer hover:border-outline-variant transition-all" onclick="selectDimensionCard(this, 200000)">
+<div class="flex items-center gap-3.5">
+<div class="w-16 h-12 rounded bg-surface-container-low border-2 border-dashed border-outline-variant flex items-center justify-center shrink-0 shadow-inner">
+<span class="material-symbols-outlined text-[20px] text-outline">grid_view</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="text-label-lg font-label-lg text-on-surface font-semibold">Custom (Modular / Atur)</span>
+</div>
+<span class="text-body-sm text-on-surface-variant block mt-0.5">Sesuaikan dengan rangka rigging panggung lokasi</span>
+</div>
+</div>
+<div class="mt-3 pt-3 border-t border-surface-container grid grid-cols-2 gap-2.5">
+<div>
+<label class="block text-[11px] font-semibold text-outline mb-1">Panjang (m)</label>
+<input class="w-full h-9 px-2.5 bg-surface-container-low border border-surface-container rounded-lg text-body-sm font-body-md text-on-surface focus:outline-none focus:border-secondary" placeholder="5.0" type="number" value="5.0">
+</div>
+<div>
+<label class="block text-[11px] font-semibold text-outline mb-1">Tinggi (m)</label>
+<input class="w-full h-9 px-2.5 bg-surface-container-low border border-surface-container rounded-lg text-body-sm font-body-md text-on-surface focus:outline-none focus:border-secondary" placeholder="3.0" type="number" value="3.0">
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 5: Finishing & Aksesori Display (Interaktif Dinamis per Kategori) -->
+<section class="space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-[20px]">hardware</span>
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Finishing &amp; Aksesori Display</h3>
+</div>
+</div>
+<!-- Finishing POSTER -->
+<div class="space-y-2 hidden" id="finishing-poster">
+<label class="flex items-center justify-between p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest cursor-pointer hover:border-outline-variant transition-colors">
+<div class="flex items-center gap-3">
+<input checked="" class="w-4 h-4 text-primary-container border-outline focus:ring-primary-container" name="finishing-opt-poster" onchange="updateCalculatedPrice()" type="radio" value="0">
+<div>
+<span class="text-label-lg font-label-lg text-on-surface block font-semibold">Tanpa Rangka (Hanya Bahan Cetak)</span>
+<span class="text-body-sm font-body-sm text-outline">Sudah dipotong rapi sesuai pola / pinggiran bersih</span>
+</div>
+</div>
+<span class="text-label-md font-label-md text-outline">Rp0</span>
+</label>
+<label class="flex items-center justify-between p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest cursor-pointer hover:border-outline-variant transition-colors">
+<div class="flex items-center gap-3">
+<input class="w-4 h-4 text-primary-container border-outline focus:ring-primary-container" name="finishing-opt-poster" onchange="updateCalculatedPrice()" type="radio" value="45000">
+<div>
+<span class="text-label-lg font-label-lg text-on-surface block font-semibold">Pasang Frame Minimalis Hitam / Putih</span>
+<span class="text-body-sm font-body-sm text-outline">Bingkai aluminium modern + mika pelindung</span>
+</div>
+</div>
+<span class="text-label-md font-label-md text-primary font-bold">+Rp45.000</span>
+</label>
+<label class="flex items-center justify-between p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest cursor-pointer hover:border-outline-variant transition-colors">
+<div class="flex items-center gap-3">
+<input class="w-4 h-4 text-primary-container border-outline focus:ring-primary-container" name="finishing-opt-poster" onchange="updateCalculatedPrice()" type="radio" value="25000">
+<div>
+<span class="text-label-lg font-label-lg text-on-surface block font-semibold">Tempel Polyfoam / Foam Board 5mm</span>
+<span class="text-body-sm font-body-sm text-outline">Papan busa ringan &amp; rata, standar sidang arsi</span>
+</div>
+</div>
+<span class="text-label-md font-label-md text-primary font-bold">+Rp25.000</span>
+</label>
+<label class="flex items-center justify-between p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest cursor-pointer hover:border-outline-variant transition-colors">
+<div class="flex items-center gap-3">
+<input class="w-4 h-4 text-primary-container border-outline focus:ring-primary-container" name="finishing-opt-poster" onchange="updateCalculatedPrice()" type="radio" value="30000">
+<div>
+<span class="text-label-lg font-label-lg text-on-surface block font-semibold">Tempel Impraboard Kaku Tahan Air</span>
+<span class="text-body-sm font-body-sm text-outline">Papan plastik berongga kaku, tahan benturan &amp; lembap</span>
+</div>
+</div>
+<span class="text-label-md font-label-md text-primary font-bold">+Rp30.000</span>
+</label>
+</div>
+<!-- Finishing SPANDUK -->
+<div class="space-y-2" id="finishing-spanduk">
+<label class="flex items-center justify-between p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest cursor-pointer hover:border-outline-variant transition-colors">
+<div class="flex items-center gap-3">
+<input checked="" class="w-4 h-4 text-primary-container border-outline focus:ring-primary-container" name="finishing-opt-spanduk" onchange="updateCalculatedPrice()" type="radio" value="0">
+<div>
+<span class="text-label-lg font-label-lg text-on-surface block font-semibold">Mata Ayam / Ring Logam Tiap Sudut (4 Sudut)</span>
+<span class="text-body-sm font-body-sm text-outline">Sudah dipres kuat dengan ring anti karat</span>
+</div>
+</div>
+<span class="text-label-sm font-label-sm text-tertiary font-bold bg-surface-container-low px-2 py-0.5 rounded-full">Gratis</span>
+</label>
+<label class="flex items-center justify-between p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest cursor-pointer hover:border-outline-variant transition-colors">
+<div class="flex items-center gap-3">
+<input class="w-4 h-4 text-primary-container border-outline focus:ring-primary-container" name="finishing-opt-spanduk" onchange="updateCalculatedPrice()" type="radio" value="5000">
+<div>
+<span class="text-label-lg font-label-lg text-on-surface block font-semibold">Mata Ayam Keliling Tiap 1 Meter</span>
+<span class="text-body-sm font-body-sm text-outline">Cocok untuk bentangan panjang agar tidak melengkung</span>
+</div>
+</div>
+<span class="text-label-md font-label-md text-primary font-bold">+Rp5.000</span>
+</label>
+<label class="flex items-center justify-between p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest cursor-pointer hover:border-outline-variant transition-colors">
+<div class="flex items-center gap-3">
+<input class="w-4 h-4 text-primary-container border-outline focus:ring-primary-container" name="finishing-opt-spanduk" onchange="updateCalculatedPrice()" type="radio" value="0">
+<div>
+<span class="text-label-lg font-label-lg text-on-surface block font-semibold">Selongsong Pipa / Bambu Kiri-Kanan</span>
+<span class="text-body-sm font-body-sm text-outline">Lipatan kantong tepi untuk disisipkan tiang</span>
+</div>
+</div>
+<span class="text-label-sm font-label-sm text-tertiary font-bold bg-surface-container-low px-2 py-0.5 rounded-full">Gratis</span>
+</label>
+<label class="flex items-center justify-between p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest cursor-pointer hover:border-outline-variant transition-colors">
+<div class="flex items-center gap-3">
+<input class="w-4 h-4 text-primary-container border-outline focus:ring-primary-container" name="finishing-opt-spanduk" onchange="updateCalculatedPrice()" type="radio" value="0">
+<div>
+<span class="text-label-lg font-label-lg text-on-surface block font-semibold">Selongsong Atas-Bawah</span>
+<span class="text-body-sm font-body-sm text-outline">Untuk gantungan vertikal atau tiang pemberat bawah</span>
+</div>
+</div>
+<span class="text-label-sm font-label-sm text-tertiary font-bold bg-surface-container-low px-2 py-0.5 rounded-full">Gratis</span>
+</label>
+<label class="flex items-center justify-between p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest cursor-pointer hover:border-outline-variant transition-colors">
+<div class="flex items-center gap-3">
+<input class="w-4 h-4 text-primary-container border-outline focus:ring-primary-container" name="finishing-opt-spanduk" onchange="updateCalculatedPrice()" type="radio" value="0">
+<div>
+<span class="text-label-lg font-label-lg text-on-surface block font-semibold">Lem Lipat Rapi Saja (Tanpa Ring)</span>
+<span class="text-body-sm font-body-sm text-outline">Pinggiran dilem press rapi untuk ditempel mandiri</span>
+</div>
+</div>
+<span class="text-label-sm font-label-sm text-tertiary font-bold bg-surface-container-low px-2 py-0.5 rounded-full">Gratis</span>
+</label>
+</div>
+<!-- Finishing BANNER (Opsi 'Upgrade Rangka Aluminium Heavy Duty' dihapus & label 'Termasuk' dihapus) -->
+<div class="space-y-2 hidden" id="finishing-banner">
+<label class="flex items-center justify-between p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest cursor-pointer hover:border-outline-variant transition-colors">
+<div class="flex items-center gap-3">
+<input checked="" class="w-4 h-4 text-primary-container border-outline focus:ring-primary-container" name="finishing-opt-banner" onchange="updateCalculatedPrice()" type="radio" value="0">
+<div>
+<span class="text-label-lg font-label-lg text-on-surface block font-semibold">Stand Rangka Lengkap + Sarung Jinjing</span>
+<span class="text-body-sm font-body-sm text-outline">Kaki penyangga fiber kokoh &amp; tas kanvas travel</span>
+</div>
+</div>
+<span class="text-label-md font-label-md text-outline">Rp0</span>
+</label>
+<label class="flex items-center justify-between p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest cursor-pointer hover:border-outline-variant transition-colors">
+<div class="flex items-center gap-3">
+<input class="w-4 h-4 text-primary-container border-outline focus:ring-primary-container" name="finishing-opt-banner" onchange="updateCalculatedPrice()" type="radio" value="-35000">
+<div>
+<span class="text-label-lg font-label-lg text-on-surface block font-semibold">Tanpa Rangka (Refill Cetakan Saja)</span>
+<span class="text-body-sm font-body-sm text-outline">Jika Anda sudah memiliki tiang/rangka banner lama</span>
+</div>
+</div>
+<span class="text-label-md font-label-md text-tertiary font-bold">-Rp35.000</span>
+</label>
+</div>
+<!-- Finishing BACKDROP -->
+<div class="space-y-2 hidden" id="finishing-backdrop">
+<label class="flex items-center justify-between p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest cursor-pointer hover:border-outline-variant transition-colors">
+<div class="flex items-center gap-3">
+<input checked="" class="w-4 h-4 text-primary-container border-outline focus:ring-primary-container" name="finishing-opt-backdrop" onchange="updateCalculatedPrice()" type="radio" value="0">
+<div>
+<span class="text-label-lg font-label-lg text-on-surface block font-semibold">Hanya Cetak + Mata Ayam Keliling Tiap 50 cm</span>
+<span class="text-body-sm font-body-sm text-outline">Siap dipasang dengan kabel tis ke rangka panggung</span>
+</div>
+</div>
+<span class="text-label-sm font-label-sm text-tertiary font-bold bg-surface-container-low px-2 py-0.5 rounded-full">Gratis</span>
+</label>
+<label class="flex items-center justify-between p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest cursor-pointer hover:border-outline-variant transition-colors">
+<div class="flex items-center gap-3">
+<input class="w-4 h-4 text-primary-container border-outline focus:ring-primary-container" name="finishing-opt-backdrop" onchange="updateCalculatedPrice()" type="radio" value="0">
+<div>
+<span class="text-label-lg font-label-lg text-on-surface block font-semibold">Finishing Kantong Selongsong Rangka Rigging</span>
+<span class="text-body-sm font-body-sm text-outline">Selongsong atas-bawah untuk disusupkan pipa truss</span>
+</div>
+</div>
+<span class="text-label-sm font-label-sm text-tertiary font-bold bg-surface-container-low px-2 py-0.5 rounded-full">Gratis</span>
+</label>
+<label class="flex items-center justify-between p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest cursor-pointer hover:border-outline-variant transition-colors">
+<div class="flex items-center gap-3">
+<input class="w-4 h-4 text-primary-container border-outline focus:ring-primary-container" name="finishing-opt-backdrop" onchange="updateCalculatedPrice()" type="radio" value="350000">
+<div>
+<span class="text-label-lg font-label-lg text-on-surface block font-semibold">Plus Rangka Portable Pop-Up Spider Display</span>
+<span class="text-body-sm font-body-sm text-outline">Rangka magnetik lipat instan + hardcase troli</span>
+</div>
+</div>
+<span class="text-label-md font-label-md text-primary font-bold">+Rp350.000</span>
+</label>
+<label class="flex items-center justify-between p-3.5 rounded-xl border border-surface-container bg-surface-container-lowest cursor-pointer hover:border-outline-variant transition-colors">
+<div class="flex items-center gap-3">
+<input class="w-4 h-4 text-primary-container border-outline focus:ring-primary-container" name="finishing-opt-backdrop" onchange="updateCalculatedPrice()" type="radio" value="150000">
+<div>
+<span class="text-label-lg font-label-lg text-on-surface block font-semibold">Plus Jasa Pemasangan &amp; Bongkar di Lokasi Kampus</span>
+<span class="text-body-sm font-body-sm text-outline">Dikerjakan teknisi profesional hingga tuntas</span>
+</div>
+</div>
+<span class="text-label-md font-label-md text-primary font-bold">+Rp150.000</span>
+</label>
+</div>
+</section>
+<!-- Section 6: Jumlah Cetak (Stepper) -->
+<section class="bg-surface-container-lowest p-4 rounded-xl border border-surface-container flex items-center justify-between shadow-sm">
+<div>
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Jumlah Cetak</h3>
+<p class="text-body-sm font-body-sm text-outline">Minimal pemesanan 1 lembar</p>
+</div>
+<!-- Quantity Stepper Component -->
+<div class="flex items-center gap-3 bg-surface-container-low p-1.5 rounded-xl border border-surface-container">
+<button aria-label="Kurangi jumlah" class="w-9 h-9 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-variant flex items-center justify-center active:scale-90 transition-transform" onclick="adjustQty(-1)" type="button">
+<span class="material-symbols-outlined text-[18px]">remove</span>
+</button>
+<span class="w-7 text-center font-headline-sm text-headline-sm text-on-surface select-none" id="qty-display">1</span>
+<button aria-label="Tambah jumlah" class="w-9 h-9 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-variant flex items-center justify-center active:scale-90 transition-transform" onclick="adjustQty(1)" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</section>
+</div>
+<!-- Sticky Bottom Calculation & Checkout Bar -->
+<aside aria-label="Checkout Ringkasan" class="fixed bottom-0 left-0 right-0 z-50 bg-white border-t border-surface-container shadow-2xl">
+<div class="max-w-lg mx-auto p-4 space-y-3">
+<div class="flex items-center justify-between">
+<span class="text-body-md font-body-md text-on-surface-variant">Total Biaya</span>
+<span class="text-headline-md font-headline-md text-primary-container font-extrabold" id="total-price">Rp66.000</span>
+</div>
+<button class="w-full h-12 bg-primary-container text-white font-label-lg text-label-lg rounded-xl shadow-md hover:brightness-105 active:scale-[0.99] transition-all flex items-center justify-center gap-2 font-bold" onclick="triggerCartSuccess()" type="button">
+<span class="material-symbols-outlined text-[20px]">shopping_cart</span>
+<span>Tambahkan ke Keranjang</span>
+</button>
+</div>
+</aside>
+<!-- Micro Interaction Toast Confirmation -->
+<div class="fixed top-16 left-1/2 -translate-x-1/2 z-50 px-4 py-3 bg-inverse-surface text-inverse-on-surface rounded-xl shadow-2xl flex items-center gap-2.5 transition-all duration-300 opacity-0 pointer-events-none -translate-y-4" id="cart-toast">
+<span class="material-symbols-outlined text-tertiary-fixed text-[20px]">check_circle</span>
+<span class="text-body-sm font-label-md">Item berhasil dimasukkan ke keranjang cetak!</span>
+</div>
+</main>
+<script>
+    let currentQty = 1;
+    let basePrice = 65000;
+    let currentCategory = 'poster';
+
+    function adjustQty(amount) {
+      currentQty = Math.max(1, currentQty + amount);
+      document.getElementById('qty-display').innerText = currentQty;
+      updateCalculatedPrice();
+    }
+
+    function selectDimensionCard(card, price) {
+      basePrice = price;
+      
+      const parent = card.closest('#dimension-' + currentCategory);
+      if (parent) {
+        const allCards = parent.querySelectorAll('.size-card');
+        allCards.forEach(c => {
+          c.classList.remove('border-2', 'border-primary-container', 'ring-2', 'ring-primary-container/20');
+          c.classList.add('border', 'border-surface-container');
+          
+          const title = c.querySelector('.text-label-lg');
+          if (title) {
+            title.classList.remove('text-primary-container', 'font-bold');
+            title.classList.add('text-on-surface');
+          }
+          
+          const box = c.querySelector('.rounded[class*="border"]');
+          if (box) {
+            box.classList.remove('bg-primary-fixed/30', 'border-primary-container');
+            box.classList.add('bg-surface-container-low', 'border-outline-variant', 'border-dashed');
+            const spanInBox = box.querySelector('span');
+            if (spanInBox) {
+              spanInBox.classList.remove('text-primary-container');
+              spanInBox.classList.add('text-outline');
+            }
+          }
+        });
+
+        card.classList.remove('border', 'border-surface-container');
+        card.classList.add('border-2', 'border-primary-container', 'ring-2', 'ring-primary-container/20');
+        
+        const title = card.querySelector('.text-label-lg');
+        if (title) {
+          title.classList.remove('text-on-surface');
+          title.classList.add('text-primary-container', 'font-bold');
+        }
+
+        const box = card.querySelector('.rounded[class*="border"]');
+        if (box) {
+          box.classList.remove('bg-surface-container-low', 'border-outline-variant', 'border-dashed');
+          box.classList.add('bg-primary-fixed/30', 'border-primary-container');
+          const spanInBox = box.querySelector('span');
+          if (spanInBox) {
+            spanInBox.classList.remove('text-outline');
+            spanInBox.classList.add('text-primary-container');
+          }
+        }
+      }
+
+      updateCalculatedPrice();
+    }
+
+    function switchCategory(category) {
+      currentCategory = category;
+      const tabs = ['poster', 'spanduk', 'banner', 'backdrop'];
+      
+      tabs.forEach(tab => {
+        const btn = document.getElementById('tab-' + tab);
+        const matSec = document.getElementById('material-' + tab);
+        const dimSec = document.getElementById('dimension-' + tab);
+        const finSec = document.getElementById('finishing-' + tab);
+
+        if (tab === category) {
+          btn.className = "flex-1 py-2 px-2 rounded-lg flex items-center justify-center gap-1 bg-surface-container-lowest text-primary-container shadow-sm font-label-md text-label-md transition-all duration-150";
+          if (matSec) matSec.classList.remove('hidden');
+          if (dimSec) dimSec.classList.remove('hidden');
+          if (finSec) finSec.classList.remove('hidden');
+        } else {
+          btn.className = "flex-1 py-2 px-2 rounded-lg flex items-center justify-center gap-1 text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all duration-150";
+          if (matSec) matSec.classList.add('hidden');
+          if (dimSec) dimSec.classList.add('hidden');
+          if (finSec) finSec.classList.add('hidden');
+        }
+      });
+
+      // Reset base price default per category
+      if (category === 'poster') basePrice = 65000;
+      else if (category === 'spanduk') basePrice = 66000;
+      else if (category === 'banner') basePrice = 55000;
+      else if (category === 'backdrop') basePrice = 225000;
+
+      updateCalculatedPrice();
+    }
+
+    function updateCalculatedPrice() {
+      // Find active finishing addon inside the visible category finishing section
+      let finishingAddon = 0;
+      const visibleFinishingSec = document.getElementById('finishing-' + currentCategory);
+      if (visibleFinishingSec) {
+        const checkedRadio = visibleFinishingSec.querySelector('input[type="radio"]:checked');
+        if (checkedRadio) {
+          finishingAddon = parseInt(checkedRadio.value, 10) || 0;
+        }
+      }
+
+      const totalPerItem = Math.max(10000, basePrice + finishingAddon);
+      const grandTotal = totalPerItem * currentQty;
+      document.getElementById('total-price').innerText = 'Rp' + grandTotal.toLocaleString('id-ID');
+    }
+
+    function triggerCartSuccess() {
+      const toast = document.getElementById('cart-toast');
+      toast.classList.remove('opacity-0', 'pointer-events-none', '-translate-y-4');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      
+      setTimeout(() => {
+        toast.classList.remove('opacity-100', 'translate-y-0');
+        toast.classList.add('opacity-0', 'pointer-events-none', '-translate-y-4');
+      }, 2500);
+    }
+  </script>
+
+
+</body></html>
