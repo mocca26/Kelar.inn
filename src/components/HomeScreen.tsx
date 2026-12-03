@@ -26,7 +26,6 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
   onAddAtkToCart,
 }) => {
   const [searchValue, setSearchValue] = useState('');
-  const [showQuickFilters, setShowQuickFilters] = useState(false);
 
   const firstName = profile.name.split(' ')[0] || 'Dimas';
 
@@ -97,39 +96,9 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
             value={searchValue}
             onChange={(e) => setSearchValue(e.target.value)}
             placeholder="Cari ATK, print skripsi, bahan maket..."
-            className="w-full h-12 pl-10 pr-12 bg-surface-container-lowest text-on-surface placeholder:text-outline text-sm rounded-xl border border-surface-container-highest shadow-xs focus:outline-none focus:border-secondary focus:ring-2 focus:ring-secondary/20 transition-all"
+            className="w-full h-12 pl-10 pr-4 bg-surface-container-lowest text-on-surface placeholder:text-outline text-sm rounded-xl border border-surface-container-highest shadow-xs focus:outline-none focus:border-secondary focus:ring-2 focus:ring-secondary/20 transition-all"
           />
-          <button
-            type="button"
-            aria-label="Filter Pencarian"
-            onClick={() => setShowQuickFilters((prev) => !prev)}
-            className="absolute right-2 w-9 h-9 rounded-lg text-primary-container hover:bg-primary-fixed flex items-center justify-center transition-colors cursor-pointer"
-          >
-            <Icon name="tune" className="text-[20px]" />
-          </button>
         </form>
-
-        {showQuickFilters && (
-          <div className="mt-2 p-3 rounded-xl bg-surface-container-lowest border border-surface-container-highest shadow-sm flex flex-wrap gap-2">
-            {['Foam Board', 'Karton Duplex', 'Print Skripsi', 'Laminating', 'Cetak Poster A1'].map(
-              (term) => (
-                <button
-                  key={term}
-                  type="button"
-                  onClick={() => {
-                    if (term === 'Print Skripsi') onNavigate('print');
-                    else if (term === 'Laminating') onNavigate('laminating');
-                    else if (term === 'Cetak Poster A1') onNavigate('banner');
-                    else onSearchSubmit(term);
-                  }}
-                  className="px-3 py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container text-xs font-semibold text-on-surface transition-colors cursor-pointer"
-                >
-                  {term}
-                </button>
-              )
-            )}
-          </div>
-        )}
       </section>
 
       {/* Desktop 2-Column Hero Split: Active Delivery Status + Student Promo Banner */}
