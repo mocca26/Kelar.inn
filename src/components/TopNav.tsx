@@ -168,31 +168,6 @@ export const TopNav: React.FC<TopNavProps> = ({
                   <span className="absolute top-2 right-2 w-2.5 h-2.5 bg-primary-container rounded-full ring-2 ring-surface" />
                 )}
               </button>
-
-              {currentScreen === 'profil' ? (
-                <button
-                  type="button"
-                  onClick={onOpenSettings}
-                  aria-label="Pengaturan"
-                  className="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface hover:bg-surface-container active:scale-95 transition-transform"
-                >
-                  <Icon name="settings" className="text-[20px]" />
-                </button>
-              ) : (
-                <button
-                  type="button"
-                  onClick={() => onNavigate('keranjang')}
-                  aria-label="Keranjang"
-                  className="relative w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center text-primary hover:bg-surface-container active:scale-95 transition-transform"
-                >
-                  <Icon name="shopping_cart" className="text-[20px]" />
-                  {cartCount > 0 && (
-                    <span className="absolute top-1 right-1 min-w-[16px] h-4 px-1 bg-primary-container text-white text-[10px] font-bold rounded-full flex items-center justify-center ring-2 ring-white tabular-nums">
-                      {cartCount}
-                    </span>
-                  )}
-                </button>
-              )}
             </div>
           </>
         ) : (
