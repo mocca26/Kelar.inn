@@ -1,5 +1,6 @@
 import React from 'react';
 import type { ScreenId } from '../types';
+import { BrandLogo } from './BrandLogo';
 import { Icon } from './Icon';
 
 interface TopNavProps {
@@ -9,7 +10,6 @@ interface TopNavProps {
   onNavigate: (screen: ScreenId) => void;
   onBack: () => void;
   onOpenNotifications: () => void;
-  onOpenSettings?: () => void;
 }
 
 const SCREEN_TITLES: Partial<Record<ScreenId, { title: string; icon: string }>> = {
@@ -28,7 +28,6 @@ export const TopNav: React.FC<TopNavProps> = ({
   onNavigate,
   onBack,
   onOpenNotifications,
-  onOpenSettings,
 }) => {
   const isMainTab =
     currentScreen === 'home' || currentScreen === 'riwayat' || currentScreen === 'profil';
@@ -43,16 +42,24 @@ export const TopNav: React.FC<TopNavProps> = ({
     <>
       {/* Desktop 3-Zone Top Bar */}
       <header className="hidden lg:block sticky top-0 z-40 w-full bg-surface-container-lowest/95 backdrop-blur-md border-b border-surface-container-highest">
-        <div className="max-w-6xl mx-auto px-8 h-16 flex items-center justify-between gap-8">
+        <div className="max-w-6xl mx-auto px-8 h-16 flex items-center justify-between gap-4">
           <button
             type="button"
             onClick={() => onNavigate('home')}
-            className="text-xl font-extrabold tracking-tight text-primary-container whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-secondary rounded-lg px-1"
+            className="flex items-center gap-2.5 text-left shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-secondary rounded-xl pr-1 py-0.5"
           >
-            Kelar.in
+            <BrandLogo className="w-10 h-10" />
+            <div className="flex flex-col leading-none">
+              <span className="text-[19px] font-extrabold tracking-tight text-primary-container leading-tight">
+                Printil
+              </span>
+              <span className="text-[11px] font-medium text-on-surface-variant leading-tight whitespace-nowrap">
+                Solusi Print &amp; Printilan Kampus
+              </span>
+            </div>
           </button>
 
-          <nav className="flex items-center gap-7 text-sm font-semibold text-on-surface-variant">
+          <nav className="flex items-center gap-4 xl:gap-6 text-[13px] xl:text-sm font-semibold text-on-surface-variant">
             <button
               type="button"
               onClick={() => onNavigate('home')}
@@ -63,6 +70,22 @@ export const TopNav: React.FC<TopNavProps> = ({
               }`}
             >
               Beranda
+            </button>
+            <button
+              type="button"
+              onClick={() => onNavigate('keranjang')}
+              className={`whitespace-nowrap shrink-0 py-1 border-b-2 transition-colors cursor-pointer flex items-center gap-1.5 ${
+                currentScreen === 'keranjang'
+                  ? 'border-primary-container text-primary-container'
+                  : 'border-transparent hover:text-on-surface'
+              }`}
+            >
+              <span>Keranjang</span>
+              {cartCount > 0 && (
+                <span className="px-1.5 py-0.5 rounded-md bg-primary-container text-white text-[11px] font-extrabold tabular-nums leading-none">
+                  {cartCount}
+                </span>
+              )}
             </button>
             <button
               type="button"
@@ -110,29 +133,16 @@ export const TopNav: React.FC<TopNavProps> = ({
             </button>
           </nav>
 
-          <div className="flex items-center gap-3 shrink-0">
+          <div className="flex items-center shrink-0">
             <button
               type="button"
               onClick={onOpenNotifications}
               aria-label="Notifikasi"
-              className="relative w-10 h-10 rounded-xl bg-surface-container-low text-on-surface hover:bg-surface-container transition-colors flex items-center justify-center cursor-pointer"
+              className="relative w-10 h-10 rounded-full bg-surface-container-low text-on-surface hover:bg-surface-container transition-colors flex items-center justify-center cursor-pointer"
             >
               <Icon name="notifications" className="text-[20px]" />
               {unreadNotifications > 0 && (
-                <span className="absolute top-2 right-2 w-2 h-2 rounded-full bg-primary-container ring-2 ring-white" />
-              )}
-            </button>
-            <button
-              type="button"
-              onClick={() => onNavigate('keranjang')}
-              className="px-4 py-2.5 rounded-xl bg-primary-container hover:bg-primary text-white text-xs font-bold flex items-center gap-2 transition-colors whitespace-nowrap shrink-0 shadow-sm cursor-pointer"
-            >
-              <Icon name="shopping_cart" className="text-[18px]" />
-              <span>Keranjang</span>
-              {cartCount > 0 && (
-                <span className="px-1.5 py-0.5 rounded-md bg-white text-primary-container text-[11px] font-extrabold tabular-nums">
-                  {cartCount}
-                </span>
+                <span className="absolute top-2 right-2 w-2.5 h-2.5 rounded-full bg-primary-container ring-2 ring-surface" />
               )}
             </button>
           </div>
@@ -146,14 +156,17 @@ export const TopNav: React.FC<TopNavProps> = ({
             <button
               type="button"
               onClick={() => onNavigate('home')}
-              className="flex items-center gap-2 text-left"
+              className="flex items-center gap-2.5 text-left min-w-0 pr-2"
             >
-              <div className="w-9 h-9 rounded-xl bg-primary-fixed flex items-center justify-center text-primary-container active:scale-95 transition-transform">
-                <Icon name="school" className="text-[22px]" />
+              <BrandLogo className="w-9 h-9 active:scale-95 transition-transform" />
+              <div className="flex flex-col min-w-0">
+                <span className="text-[18px] font-extrabold text-primary-container tracking-tight leading-none">
+                  Printil
+                </span>
+                <span className="text-[10px] font-medium text-on-surface-variant leading-tight mt-0.5 truncate">
+                  Solusi Print &amp; Printilan Kampus
+                </span>
               </div>
-              <span className="text-[20px] font-extrabold text-primary-container tracking-tight leading-none">
-                Kelar.in
-              </span>
             </button>
 
             <div className="flex items-center gap-2">
@@ -205,7 +218,7 @@ export const TopNav: React.FC<TopNavProps> = ({
                 />
               )}
               <h1 className="text-[16px] font-bold text-on-surface tracking-tight leading-tight line-clamp-1">
-                {subHeader?.title || 'Kelar.in'}
+                {subHeader?.title || 'Printil'}
               </h1>
             </div>
 

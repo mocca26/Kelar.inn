@@ -165,7 +165,7 @@ export const ProfilScreen: React.FC<ProfilScreenProps> = ({
               {
                 id: 'about',
                 title: 'Tentang Aplikasi',
-                desc: 'Kelar.in v2.4.0 • Solusi Lembur Cepat Mahasiswa',
+                desc: 'Printil v2.4.0 • Solusi Print & Printilan Kampus',
                 icon: 'info',
                 iconWrap: 'bg-surface-container-high text-secondary',
               },
@@ -212,9 +212,11 @@ export const ProfilScreen: React.FC<ProfilScreenProps> = ({
 
         <div className="text-center lg:text-left space-y-0.5">
           <p className="text-[11px] text-outline font-medium">
-            Kelar.in App v2.4.0 (Campus Edition - UI Depok)
+            Printil App v2.4.0 (Campus Edition - UI Depok)
           </p>
-          <p className="text-[10px] text-outline/80">Solusi Lembur Cepat Mahasiswa © 2025</p>
+          <p className="text-[10px] text-outline/80">
+            Solusi Print &amp; Printilan Kampus © 2025
+          </p>
         </div>
       </section>
 
@@ -401,10 +403,10 @@ export const ProfilScreen: React.FC<ProfilScreenProps> = ({
                 {activeSheet === 'privacy' || activeSheet === 'settings'
                   ? 'Pengaturan & Privasi Berkas'
                   : activeSheet === 'help'
-                    ? 'Pusat Bantuan Kelar.in'
+                    ? 'Pusat Bantuan Printil'
                     : activeSheet === 'contact'
                       ? 'Hubungi Kami (24 Jam)'
-                      : 'Tentang Kelar.in'}
+                      : 'Tentang Printil'}
               </h3>
               <button
                 type="button"
@@ -484,7 +486,7 @@ export const ProfilScreen: React.FC<ProfilScreenProps> = ({
             {activeSheet === 'about' && (
               <div className="space-y-2 text-xs text-on-surface-variant leading-relaxed">
                 <p className="font-bold text-on-surface text-sm">
-                  Kelar.in v2.4.0 (Campus Edition)
+                  Printil v2.4.0 (Campus Edition)
                 </p>
                 <p>
                   Platform layanan cetak kilat, fotokopi, laminating, cetak banner/poster, dan katalog ATK &amp; bahan maket mahasiswa dengan pengantaran same-day terpadu.

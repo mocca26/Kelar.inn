@@ -377,7 +377,7 @@ export const INITIAL_NOTIFICATIONS: NotificationItem[] = [
   {
     id: 'notif-3',
     title: 'Pesanan #KL-8710 Selesai',
-    message: 'Terima kasih telah memesan Bahan Maket Studio 2 di Kelar.in.',
+    message: 'Terima kasih telah memesan Bahan Maket Studio 2 di Printil.',
     time: 'Kemarin',
     unread: false,
     targetScreen: 'riwayat',

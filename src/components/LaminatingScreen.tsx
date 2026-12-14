@@ -168,7 +168,7 @@ export const LaminatingScreen: React.FC<LaminatingScreenProps> = ({ onAddPrintTo
               </div>
             ) : (
               <div className="p-3.5 rounded-xl bg-surface-container-low border border-surface-container-highest text-xs text-on-surface-variant leading-relaxed">
-                Kurir Kelar.in akan menjemput berkas fisikmu di titik kampus sebelum dilaminating dan diantar kembali dengan kemasan pelindung.
+                Kurir Printil akan menjemput berkas fisikmu di titik kampus sebelum dilaminating dan diantar kembali dengan kemasan pelindung.
               </div>
             )}
           </section>

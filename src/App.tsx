@@ -399,7 +399,6 @@ export default function App() {
         onNavigate={navigate}
         onBack={goBack}
         onOpenNotifications={() => setNotificationsOpen(true)}
-        onOpenSettings={() => setProfileSheet('settings')}
       />
 
       {/* Responsive Container: Mobile 390–512px centered feel, Desktop expansive 6xl multi-column */}
